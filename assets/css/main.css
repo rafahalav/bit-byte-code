@@ -4,6 +4,13 @@
   --surface-2: #122338;
   --blue: #2589FF;
   --cyan: #36C5F0;
+  --amber: #F1C75B;
+  --orange: #FF9B54;
+  --cyan-soft: #75DDF5;
+  --gold: #DDAF45;
+  --violet: #B18CFF;
+  --amber-glow: rgba(241, 199, 91, .16);
+  --orange-glow: rgba(255, 155, 84, .14);
   --steel: #9AAFC3;
   --cloud: #EAF1F8;
   --border: rgba(154, 175, 195, .15);
@@ -156,7 +163,7 @@ button {
 .hero h1 {
   max-width: 850px;
   margin: 28px 0 22px;
-  font-size: clamp(2.7rem, 6vw, 5.1rem);
+  font-size: clamp(2.2rem, 4.2vw, 3.8rem);
   line-height: 1.08;
   letter-spacing: -.055em;
   font-weight: 700;
@@ -241,7 +248,23 @@ button {
 }
 
 .editorial-section {
-  background: #091827;
+  background-color: #091827;
+  background-image:
+    linear-gradient(rgba(7, 19, 33, .48), rgba(7, 19, 33, .62)),
+    url("/images/banners/knowledge-ocean-banner.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.articles-section {
+  background-color: #091827;
+  background-image:
+    linear-gradient(rgba(7, 19, 33, .48), rgba(7, 19, 33, .65)),
+    url("/images/banners/publications-background.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .section-heading {
@@ -1112,3 +1135,944 @@ button {
     padding: 20px;
   }
 }
+
+/* =========================================================
+   BIT BYTE CODE — EDITORIAL DESIGN V2
+   Homepage visual refinement
+   ========================================================= */
+
+:root {
+  --editorial-line: rgba(154, 175, 195, .12);
+  --editorial-glow: rgba(37, 137, 255, .16);
+  --editorial-radius: 7px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 660px;
+  background:
+    linear-gradient(rgba(54, 197, 240, .025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(54, 197, 240, .025) 1px, transparent 1px),
+    radial-gradient(ellipse at 82% 48%, rgba(37, 137, 255, .19), transparent 36%),
+    linear-gradient(115deg, #071321 5%, #0A1B2E 65%, #0D2035);
+  background-size: 48px 48px, 48px 48px, auto, auto;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 34%;
+  height: 100%;
+  border-left: 1px solid rgba(54, 197, 240, .07);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(37, 137, 255, .025)
+  );
+  pointer-events: none;
+}
+
+.hero-content {
+  max-width: var(--container);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 14px;
+  border: 1px solid rgba(54, 197, 240, .2);
+  border-radius: 3px;
+  background: rgba(13, 27, 42, .65);
+}
+
+.hero h1 {
+  max-width: 900px;
+  font-size: clamp(3rem, 6.2vw, 5.5rem);
+  line-height: 1.04;
+  letter-spacing: -.06em;
+}
+
+.hero h1 span {
+  color: var(--cyan);
+  text-shadow: 0 0 35px rgba(54, 197, 240, .14);
+}
+
+.hero-description {
+  max-width: 620px;
+  line-height: 1.85;
+}
+
+.hero-signature {
+  gap: 0;
+  align-items: center;
+}
+
+.hero-signature span {
+  padding-inline: 17px;
+  border-right: 1px solid var(--editorial-line);
+}
+
+.hero-signature span:first-child {
+  padding-left: 0;
+}
+
+.hero-signature span:last-child {
+  border-right: 0;
+}
+
+.hero-decoration {
+  z-index: 1;
+  opacity: .8;
+  filter: drop-shadow(0 0 22px rgba(54, 197, 240, .12));
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+  padding-bottom: 27px;
+  border-bottom: 1px solid var(--editorial-line);
+  margin-bottom: 38px;
+}
+
+.section-label {
+  display: inline-block;
+  padding-bottom: 7px;
+}
+
+.section-heading h2,
+.projects-content h2 {
+  letter-spacing: -.055em;
+}
+
+.section-heading h2 span,
+.about-content h2 span,
+.projects-content h2 span {
+  color: var(--cyan);
+}
+
+/* EDITORIAL CATEGORIES */
+
+.category-grid {
+  gap: 14px;
+}
+
+.category-card {
+  min-height: 255px;
+  padding: 30px;
+  overflow: hidden;
+  border-radius: var(--editorial-radius);
+  background:
+    linear-gradient(145deg, rgba(18, 35, 56, .94), rgba(9, 24, 39, .96));
+  transition:
+    border-color .25s ease,
+    transform .25s ease,
+    background .25s ease,
+    box-shadow .25s ease;
+}
+
+.category-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 3px;
+  height: 0;
+  background: var(--cyan);
+  transition: height .25s ease;
+}
+
+.category-card:hover {
+  border-color: rgba(54, 197, 240, .42);
+  background: linear-gradient(145deg, #142941, #0D1B2A);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, .16);
+  transform: translateY(-5px);
+}
+
+.category-card:hover::before {
+  height: 100%;
+}
+
+.card-number {
+  font-size: .7rem;
+  letter-spacing: .12em;
+}
+
+.card-icon {
+  padding: 8px 10px;
+  border: 1px solid rgba(54, 197, 240, .18);
+  border-radius: 3px;
+  background: rgba(54, 197, 240, .045);
+  letter-spacing: .04em;
+}
+
+.category-card h3 {
+  font-size: 1.17rem;
+  letter-spacing: -.025em;
+}
+
+.category-card p {
+  max-width: 280px;
+  line-height: 1.75;
+}
+
+/* ARTICLE CARDS */
+
+.article-grid {
+  gap: 16px;
+}
+
+.article-card {
+  min-height: 285px;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  border-radius: var(--editorial-radius);
+  background:
+    linear-gradient(155deg, rgba(18, 35, 56, .92), rgba(13, 27, 42, .98));
+  transition:
+    border-color .25s ease,
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+
+.article-card:hover {
+  border-color: rgba(54, 197, 240, .4);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, .17);
+  transform: translateY(-4px);
+}
+
+.article-card h3 {
+  margin-top: 20px;
+  font-size: 1.27rem;
+  line-height: 1.4;
+  letter-spacing: -.025em;
+}
+
+.article-card h3 a {
+  transition: color .2s ease;
+}
+
+.article-card h3 a:hover {
+  color: var(--cyan);
+}
+
+.article-card p {
+  line-height: 1.75;
+}
+
+.article-link {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 18px;
+  font-weight: 600;
+  transition: color .2s ease;
+}
+
+.article-link:hover {
+  color: var(--cloud);
+}
+
+/* ABOUT AND PROJECTS */
+
+.about-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 90% 50%, rgba(37, 137, 255, .09), transparent 40%),
+    var(--surface);
+}
+
+.about-content h2 {
+  max-width: 850px;
+  letter-spacing: -.055em;
+}
+
+.about-content > p {
+  line-height: 1.9;
+}
+
+.projects-section {
+  background:
+    linear-gradient(110deg, rgba(37, 137, 255, .045), transparent 65%);
+}
+
+.projects-content > p {
+  line-height: 1.85;
+}
+
+/* BUTTON REFINEMENT */
+
+.button {
+  border-radius: 3px;
+}
+
+.button-primary {
+  box-shadow: 0 5px 20px rgba(37, 137, 255, .16);
+}
+
+.button-secondary {
+  background: rgba(13, 27, 42, .4);
+}
+
+.button-secondary:hover {
+  border-color: rgba(54, 197, 240, .5);
+  background: rgba(54, 197, 240, .06);
+}
+
+/* RESPONSIVE REFINEMENT */
+
+@media (max-width: 900px) {
+  .hero {
+    min-height: 590px;
+  }
+
+  .hero::after {
+    width: 22%;
+  }
+
+  .category-card {
+    min-height: 235px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    background-size: 36px 36px, 36px 36px, auto, auto;
+  }
+
+  .hero::after {
+    display: none;
+  }
+
+  .hero-content {
+    padding-block: 75px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.65rem, 11vw, 3.6rem);
+  }
+
+  .hero-signature span {
+    padding-inline: 10px;
+  }
+
+  .hero-signature span:first-child {
+    padding-left: 0;
+  }
+
+  .section-heading {
+    padding-bottom: 22px;
+    margin-bottom: 30px;
+  }
+
+  .category-card,
+  .article-card {
+    padding: 25px;
+  }
+
+  .article-card {
+    min-height: 250px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-card,
+  .article-card,
+  .button {
+    transition: none;
+  }
+}
+
+
+/* =========================================================
+   BIT BYTE CODE — HERO VISUAL IDENTITY
+   Original vector technology banner
+   ========================================================= */
+
+.hero {
+  min-height: 680px;
+  background-color: #071321;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(7, 19, 33, .98) 0%,
+      rgba(7, 19, 33, .94) 34%,
+      rgba(7, 19, 33, .68) 53%,
+      rgba(7, 19, 33, .12) 100%
+    ),
+    url("/images/hero-circuit.svg");
+  background-repeat: no-repeat;
+  background-position: center, center right;
+  background-size: cover, cover;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: var(--container);
+}
+
+.hero h1 {
+  max-width: 780px;
+  font-size: clamp(2.8rem, 5.4vw, 5rem);
+  line-height: 1.06;
+}
+
+.hero h1 span {
+  color: var(--cyan);
+  text-shadow: 0 0 28px rgba(54, 197, 240, .2);
+}
+
+.hero-description {
+  max-width: 590px;
+  color: #C1D2E2;
+  line-height: 1.8;
+}
+
+.hero .eyebrow {
+  border-left: 3px solid var(--cyan);
+  padding: 9px 14px;
+  background: rgba(7, 19, 33, .72);
+  box-shadow: 0 0 24px rgba(37, 137, 255, .08);
+}
+
+.hero-signature {
+  position: relative;
+  z-index: 2;
+  margin-top: 42px;
+  color: var(--cyan);
+  letter-spacing: .2em;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    min-height: 620px;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(7, 19, 33, .97),
+        rgba(7, 19, 33, .78)
+      ),
+      url("/images/hero-circuit.svg");
+    background-position: center, 62% center;
+    background-size: cover, auto 100%;
+  }
+
+  .hero h1 {
+    max-width: 680px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 650px;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(7, 19, 33, .94),
+        rgba(7, 19, 33, .82)
+      ),
+      url("/images/hero-circuit.svg");
+    background-position: center, 65% center;
+    background-size: cover, auto 100%;
+  }
+
+  .hero-content {
+    padding-block: 75px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.55rem, 10vw, 3.6rem);
+  }
+
+  .hero-signature {
+    margin-top: 30px;
+    letter-spacing: .1em;
+  }
+}
+
+/* =========================================================
+   BIT BYTE CODE — ARTICLE TITLE READABILITY
+   Ajuste específico para títulos editoriais longos
+   ========================================================= */
+
+.article-header {
+  padding: 64px 0 46px;
+}
+
+.article-header-inner {
+  max-width: 1000px;
+}
+
+.article-back {
+  margin-bottom: 28px;
+}
+
+.article-header h1 {
+  max-width: 1000px;
+  font-size: clamp(2rem, 4.2vw, 3.25rem);
+  line-height: 1.14;
+  letter-spacing: -.04em;
+}
+
+@media (max-width: 600px) {
+  .article-header {
+    padding: 48px 0 36px;
+  }
+
+  .article-header h1 {
+    font-size: clamp(1.85rem, 8vw, 2.5rem);
+    line-height: 1.16;
+  }
+}
+
+
+
+/* =========================================================
+   BIT BYTE CODE — EDITORIAL CATEGORY ILLUSTRATIONS
+   Five original vector compositions
+   ========================================================= */
+
+.category-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 355px;
+  padding: 25px 26px 34px;
+}
+
+.category-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 150px;
+  margin: 2px 0 12px;
+  overflow: hidden;
+}
+
+.category-visual::after {
+  content: "";
+  position: absolute;
+  inset: 12% 5% 8% 0;
+  background: radial-gradient(
+    ellipse at 48% 55%,
+    rgba(37, 137, 255, .10),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.category-visual img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+  filter: drop-shadow(0 0 12px rgba(37, 137, 255, .12));
+  transition: transform .35s ease, filter .35s ease;
+}
+
+.category-visual img.category-banner {
+  object-fit: cover;
+  object-position: center;
+}
+
+.category-card:hover .category-visual img {
+  transform: translateY(-3px) scale(1.035);
+  filter: drop-shadow(0 0 18px rgba(54, 197, 240, .22));
+}
+
+.category-card h3 {
+  margin: 7px 0 9px;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+
+.category-card p {
+  max-width: 100%;
+  margin-bottom: 18px;
+  line-height: 1.7;
+}
+
+.card-arrow {
+  bottom: 19px;
+}
+
+@media (max-width: 900px) {
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card {
+    min-height: 330px;
+  }
+
+  .category-visual {
+    height: 145px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-visual img {
+    transition: none;
+  }
+}
+
+/* =========================================================
+   HERO IMAGE — BIT BYTE CODE
+   ========================================================= */
+
+.hero {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(7, 19, 33, .97) 0%,
+      rgba(7, 19, 33, .91) 34%,
+      rgba(7, 19, 33, .60) 58%,
+      rgba(7, 19, 33, .16) 100%
+    ),
+    var(--hero-image);
+  background-size: cover, cover;
+  background-position: center, center right;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(7, 19, 33, .96),
+        rgba(7, 19, 33, .78)
+      ),
+      var(--hero-image);
+    background-position: center, 65% center;
+  }
+}
+
+/* =========================================================
+   NEON EDITORIAL — ACCENT COLORS
+   ========================================================= */
+
+.card-number {
+  color: var(--amber);
+}
+
+.section-heading h2 span {
+  color: var(--amber);
+}
+
+.card-arrow {
+  color: var(--orange);
+  text-shadow: 0 0 12px var(--orange-glow);
+}
+
+
+/* =========================================================
+
+
+/* =========================================================
+   BIT BYTE CODE — VIOLET CATEGORY CARDS
+   Violet editorial identity — Section 01
+   ========================================================= */
+
+.category-card {
+  border-color: rgba(190, 158, 255, .42);
+  background: linear-gradient(
+    145deg,
+    rgba(77, 52, 122, .97),
+    rgba(37, 29, 72, .98)
+  );
+}
+
+.category-card::before {
+  background: linear-gradient(180deg, #C5A6FF, #9365F5);
+}
+
+.category-card:hover {
+  border-color: rgba(200, 174, 255, .72);
+  background: linear-gradient(
+    145deg,
+    rgba(91, 62, 145, .98),
+    rgba(47, 35, 88, .99)
+  );
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, .16),
+    0 0 24px rgba(139, 92, 246, .18);
+}
+
+.card-number {
+  color: #D0B9FF;
+}
+
+.card-arrow {
+  color: #C5A6FF;
+  text-shadow: 0 0 12px rgba(177, 140, 255, .38);
+}
+
+/* END VIOLET CATEGORY CARDS */
+
+
+/* =========================================================
+   BIT BYTE CODE — TOXIC GREEN ARTICLE CARDS
+   Subtle toxic green editorial identity — Section 02
+   ========================================================= */
+
+.article-card {
+  border: 1px solid rgba(163, 230, 53, .16);
+  background:
+    linear-gradient(
+      150deg,
+      rgba(24, 38, 43, .96),
+      rgba(11, 24, 40, .98)
+    );
+}
+
+.article-card:hover {
+  border-color: rgba(163, 230, 53, .38);
+  background:
+    linear-gradient(
+      150deg,
+      rgba(30, 46, 43, .97),
+      rgba(13, 27, 41, .98)
+    );
+  box-shadow:
+    0 14px 32px rgba(0, 0, 0, .17),
+    0 0 18px rgba(163, 230, 53, .07);
+}
+
+.article-date {
+  color: #B8E986;
+}
+
+.article-link {
+  color: #A3E635;
+}
+
+.article-link:hover {
+  color: #D1F5A3;
+}
+
+.article-card h3 a:hover {
+  color: #A3E635;
+}
+
+/* END TOXIC GREEN ARTICLE CARDS */
+
+
+/* =========================================================
+   BIT BYTE CODE — LABORATORY BACKGROUND
+   Section 04 — Digital intelligence and engineering
+   ========================================================= */
+
+.projects-section {
+  background-color: #071321;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(7, 19, 33, .94) 0%,
+      rgba(7, 19, 33, .84) 38%,
+      rgba(7, 19, 33, .60) 72%,
+      rgba(7, 19, 33, .55) 100%
+    ),
+    url("/images/banners/laboratory-background.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* END LABORATORY BACKGROUND */
+
+
+/* BIT BYTE CODE — LABORATORY BACKGROUND REFINED */
+
+.projects-section {
+  background-color: #071321;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(7, 19, 33, .94) 0%,
+      rgba(7, 19, 33, .86) 38%,
+      rgba(7, 19, 33, .60) 100%
+    ),
+    url("/images/banners/laboratory-background.png");
+  background-position: center, right center;
+  background-size: cover, auto 100%;
+  background-repeat: no-repeat;
+}
+
+/* END LABORATORY BACKGROUND REFINED */
+
+
+/* BIT BYTE CODE — PHILOSOPHY BACKGROUND
+   Subtle geometric technology atmosphere — Section 03 */
+
+.about-section {
+  background-color: #0D1B2A;
+  background-image:
+    radial-gradient(
+      ellipse at 88% 48%,
+      rgba(54, 197, 240, .075) 0%,
+      rgba(37, 137, 255, .035) 28%,
+      transparent 58%
+    ),
+    linear-gradient(
+      115deg,
+      transparent 0%,
+      rgba(18, 35, 56, .12) 55%,
+      rgba(37, 137, 255, .035) 100%
+    );
+  background-repeat: no-repeat;
+}
+
+/* END PHILOSOPHY BACKGROUND */
+
+
+/* BIT BYTE CODE — PHILOSOPHY BACKGROUND
+   Subtle geometric technology atmosphere — Section 03 */
+
+.about-section {
+  background-color: #0D1B2A;
+  background-image:
+    radial-gradient(
+      ellipse at 88% 48%,
+      rgba(54, 197, 240, .075) 0%,
+      rgba(37, 137, 255, .035) 28%,
+      transparent 58%
+    ),
+    linear-gradient(
+      115deg,
+      transparent 0%,
+      rgba(18, 35, 56, .12) 55%,
+      rgba(37, 137, 255, .035) 100%
+    ),
+    repeating-linear-gradient(
+      135deg,
+      rgba(117, 221, 245, .018) 0px,
+      rgba(117, 221, 245, .018) 1px,
+      transparent 1px,
+      transparent 38px
+    ),
+    radial-gradient(
+      circle,
+      rgba(117, 221, 245, .10) 1px,
+      transparent 1.5px
+    );
+
+  background-position:
+    center,
+    center,
+    center,
+    right center;
+
+  background-size:
+    auto,
+    auto,
+    auto,
+    42px 42px;
+
+  background-repeat:
+    no-repeat,
+    no-repeat,
+    repeat,
+    repeat;
+}
+
+/* END PHILOSOPHY BACKGROUND */
+
+
+/* BIT BYTE CODE — FOOTER TECH GRID
+   Horizontal and diagonal engineering grid */
+
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #050E18;
+  background-image:
+    linear-gradient(
+      0deg,
+      transparent 0%,
+      transparent 49.7%,
+      rgba(54, 197, 240, .10) 50%,
+      transparent 50.3%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px,
+      transparent 34px,
+      rgba(54, 197, 240, .075) 35px,
+      transparent 36px
+    ),
+    repeating-linear-gradient(
+      135deg,
+      transparent 0px,
+      transparent 48px,
+      rgba(37, 137, 255, .065) 49px,
+      transparent 50px
+    ),
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(37, 137, 255, .12),
+      transparent 72%
+    );
+}
+
+.site-footer > .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* END FOOTER TECH GRID */
+
+
+/* BIT BYTE CODE — GLACIAL OCEAN SECTION 01
+   Iceberg, cyan and arctic white atmosphere */
+
+.editorial-section {
+  background-color: #DDF5FA;
+  background-image:
+    linear-gradient(
+      110deg,
+      rgba(239, 251, 253, .91) 0%,
+      rgba(220, 246, 251, .84) 48%,
+      rgba(188, 232, 243, .76) 100%
+    ),
+    url("/images/banners/knowledge-ocean-banner.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.editorial-section .section-label {
+  color: #167D9B;
+}
+
+.editorial-section .section-heading h2 {
+  color: #102B42;
+}
+
+.editorial-section .section-heading h2 span {
+  color: #168FB8;
+}
+
+.editorial-section .section-heading > p {
+  color: #36596D;
+}
+
+/* END GLACIAL OCEAN SECTION 01 */

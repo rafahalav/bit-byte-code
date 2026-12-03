@@ -1,6 +1,7 @@
 {{ define "main" }}
+{{ $heroImage := resources.Get "images/hero-tech-hub.png" }}
 
-<section class="hero">
+<section class="hero" style="--hero-image: url('{{ $heroImage.RelPermalink }}')">
   <div class="container hero-content">
 
     <div class="eyebrow">
@@ -44,6 +45,13 @@
 </section>
 
 <section class="editorial-section" id="editorias">
+  {{ $linuxBanner := resources.Get "images/banners/linux-banner.png" }}
+  {{ $securityBanner := resources.Get "images/banners/security-banner.png" }}
+
+  {{ $aiBanner := resources.Get "images/banners/ai-banner.png" }}
+  {{ $softwareBanner := resources.Get "images/banners/software-banner.png" }}
+  {{ $engineeringBanner := resources.Get "images/banners/engineering-banner.png" }}
+
   <div class="container">
 
     <div class="section-heading">
@@ -58,7 +66,7 @@
 
       <article class="category-card">
         <span class="card-number">01</span>
-        <div class="card-icon">AI / ML</div>
+        <div class="category-visual"><img src="{{ $aiBanner.RelPermalink }}" class="category-banner" alt="Banner de inteligência artificial" loading="lazy"></div>
         <h3>Inteligência Artificial</h3>
         <p>Modelos de linguagem, IA generativa, APIs e aplicações híbridas.</p>
         <span class="card-arrow">↗</span>
@@ -66,7 +74,7 @@
 
       <article class="category-card">
         <span class="card-number">02</span>
-        <div class="card-icon">&lt;/&gt;</div>
+        <div class="category-visual"><img src="{{ $softwareBanner.RelPermalink }}" class="category-banner" alt="Banner de desenvolvimento de software" loading="lazy"></div>
         <h3>Desenvolvimento</h3>
         <p>Python, arquitetura de software, automação e engenharia de código.</p>
         <span class="card-arrow">↗</span>
@@ -74,7 +82,7 @@
 
       <article class="category-card">
         <span class="card-number">03</span>
-        <div class="card-icon">LINUX</div>
+        <div class="category-visual"><img src="{{ $linuxBanner.RelPermalink }}" class="category-banner" alt="Banner Linux e Open Source" loading="lazy"></div>
         <h3>Linux & Open Source</h3>
         <p>Sistemas, ferramentas livres, infraestrutura e ambientes de desenvolvimento.</p>
         <span class="card-arrow">↗</span>
@@ -82,7 +90,7 @@
 
       <article class="category-card">
         <span class="card-number">04</span>
-        <div class="card-icon">ENG / SYS</div>
+        <div class="category-visual"><img src="{{ $engineeringBanner.RelPermalink }}" class="category-banner" alt="Banner de engenharia e infraestrutura" loading="lazy"></div>
         <h3>Engenharia & Infraestrutura</h3>
         <p>Telecomunicações, redes, sistemas elétricos e automação.</p>
         <span class="card-arrow">↗</span>
@@ -90,7 +98,7 @@
 
       <article class="category-card">
         <span class="card-number">05</span>
-        <div class="card-icon">SEC / LAB</div>
+        <div class="category-visual"><img src="{{ $securityBanner.RelPermalink }}" class="category-banner" alt="Banner de segurança digital e pesquisa" loading="lazy"></div>
         <h3>Segurança & Pesquisa</h3>
         <p>Auditoria de código, análise técnica, segurança e experimentação.</p>
         <span class="card-arrow">↗</span>

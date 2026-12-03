@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="760">
+      <stop stop-color="#071321"/>
+      <stop offset="1" stop-color="#0B2340"/>
+    </linearGradient>
+
+    <linearGradient id="chip" x1="920" y1="240" x2="1330" y2="570">
+      <stop stop-color="#123C68"/>
+      <stop offset=".55" stop-color="#071A30"/>
+      <stop offset="1" stop-color="#0B3155"/>
+    </linearGradient>
+
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2589FF"/>
+      <stop offset="1" stop-color="#36C5F0"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop stop-color="#087FFF" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#087FFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="light" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#36C5F0" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="760" fill="url(#bg)"/>
+  <rect width="1600" height="760" fill="url(#grid)"/>
+
+  <ellipse cx="1120" cy="370" rx="520" ry="430" fill="url(#glow)"/>
+
+  <!-- Circuitos de fundo -->
+  <g stroke="#168BFF" stroke-width="2" stroke-opacity=".55">
+    <path d="M650 420H850L950 320H1080"/>
+    <path d="M720 480H890L1010 360H1190"/>
+    <path d="M800 550H920L1040 430H1370"/>
+    <path d="M870 620H1020L1130 510H1500"/>
+    <path d="M930 180H1080L1160 260H1450"/>
+    <path d="M1040 110H1200L1280 190H1540"/>
+    <path d="M1240 80V150L1330 240H1530"/>
+    <path d="M1430 120V210L1510 290H1600"/>
+    <path d="M780 300H900L980 220H1080"/>
+  </g>
+
+  <g fill="#36C5F0" filter="url(#light)">
+    <circle cx="850" cy="420" r="4"/>
+    <circle cx="890" cy="480" r="4"/>
+    <circle cx="920" cy="550" r="4"/>
+    <circle cx="1020" cy="620" r="4"/>
+    <circle cx="1080" cy="180" r="4"/>
+    <circle cx="1200" cy="110" r="4"/>
+    <circle cx="1450" cy="180" r="4"/>
+    <circle cx="1510" cy="290" r="4"/>
+  </g>
+
+  <!-- Globo digital -->
+  <g stroke="#2589FF" stroke-width="2" stroke-opacity=".65">
+    <circle cx="1190" cy="235" r="180"/>
+    <ellipse cx="1190" cy="235" rx="85" ry="180"/>
+    <ellipse cx="1190" cy="235" rx="145" ry="180"/>
+    <ellipse cx="1190" cy="235" rx="180" ry="65"/>
+    <ellipse cx="1190" cy="235" rx="180" ry="125"/>
+  </g>
+
+  <circle cx="1190" cy="235" r="180"
+          stroke="#36C5F0" stroke-opacity=".5" stroke-width="3"/>
+
+  <g fill="#36C5F0" filter="url(#light)">
+    <circle cx="1070" cy="125" r="5"/>
+    <circle cx="1300" cy="105" r="4"/>
+    <circle cx="1355" cy="250" r="5"/>
+    <circle cx="1135" cy="390" r="4"/>
+    <circle cx="1005" cy="260" r="4"/>
+    <circle cx="1260" cy="370" r="4"/>
+  </g>
+
+  <!-- Plataforma do processador -->
+  <path d="M850 405L1110 285L1450 405L1180 550Z"
+        fill="#061426" stroke="#168BFF" stroke-width="3"/>
+
+  <path d="M850 405L1180 550V600L850 455Z"
+        fill="#071A2D" stroke="#168BFF" stroke-width="2"/>
+
+  <path d="M1180 550L1450 405V455L1180 600Z"
+        fill="#0A2540" stroke="#36C5F0" stroke-width="2"/>
+
+  <!-- Corpo do chip -->
+  <path d="M920 360L1110 275L1370 370L1180 465Z"
+        fill="url(#chip)" stroke="#36C5F0" stroke-width="3"
+        filter="url(#light)"/>
+
+  <path d="M920 360L1180 465V520L920 415Z"
+        fill="#09213A" stroke="#168BFF" stroke-width="2"/>
+
+  <path d="M1180 465L1370 370V425L1180 520Z"
+        fill="#0D2C4A" stroke="#2589FF" stroke-width="2"/>
+
+  <!-- Símbolo B -->
+  <g transform="translate(1080 330) skewY(21)">
+    <path d="M0 0V90H48C90 90 90 45 48 45H0M0 45H52C100 45 100 90 52 90"
+          stroke="url(#blue)" stroke-width="11"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M85 0H110V-15" stroke="#36C5F0" stroke-width="4"/>
+    <circle cx="110" cy="-18" r="5" fill="#36C5F0"/>
+  </g>
+
+  <!-- Pinos do processador -->
+  <g stroke="#36C5F0" stroke-width="5" stroke-linecap="round" filter="url(#light)">
+    <path d="M960 420V462M995 434V477M1030 448V492M1065 462V505M1100 476V520"/>
+    <path d="M1240 440V485M1275 425V470M1310 410V455M1345 395V440"/>
+    <path d="M1120 290L1105 255M1160 275L1145 240M1200 260L1185 225"/>
+  </g>
+
+  <!-- Geometria e pontos -->
+  <g stroke="#2589FF" stroke-width="2" stroke-opacity=".65">
+    <path d="M780 180L820 155L860 180V225L820 250L780 225Z"/>
+    <path d="M1450 520L1490 495L1530 520V565L1490 590L1450 565Z"/>
+    <path d="M750 590H830L860 560"/>
+    <path d="M1370 650H1460L1500 610"/>
+  </g>
+
+  <g fill="#36C5F0" filter="url(#light)">
+    <circle cx="820" cy="155" r="4"/>
+    <circle cx="1490" cy="495" r="4"/>
+    <circle cx="830" cy="590" r="4"/>
+    <circle cx="1460" cy="650" r="4"/>
+  </g>
+</svg>
