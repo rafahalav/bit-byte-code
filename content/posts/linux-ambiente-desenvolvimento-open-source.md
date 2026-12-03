@@ -1,7 +1,7 @@
 +++
 title = "Linux como ambiente de desenvolvimento: ferramentas open source na construção de projetos reais"
 date = 2026-12-03T16:00:00-03:00
-draft = true
+draft = false
 description = "Como Linux, Python, Git e ferramentas open source formam um ambiente flexível para desenvolver, testar e manter projetos reais de software."
 categories = ["Linux e Open Source"]
 tags = ["Linux", "Python", "Git", "GitHub", "Open Source", "Desenvolvimento", "Hugo", "Automação"]
