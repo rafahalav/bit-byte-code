@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 800 170"
+     role="img"
+     aria-labelledby="brand-title brand-desc">
+  <title id="brand-title">Bit Byte Code — Tecnologia, IA e engenharia sem fronteiras</title>
+  <desc id="brand-desc">Logotipo Bit Byte Code com símbolo geométrico B em azul e ciano.</desc>
+
+  <defs>
+    <linearGradient id="brand-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2589FF"/>
+      <stop offset="100%" stop-color="#36C5F0"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(12 18)">
+    <path d="M31 10 V90"
+          fill="none" stroke="url(#brand-gradient)"
+          stroke-width="12" stroke-linecap="round"/>
+
+    <path d="M36 17 H65
+             C87 17 89 47 65 49
+             H36
+             M36 49 H70
+             C96 49 96 83 70 83
+             H36"
+          fill="none" stroke="url(#brand-gradient)"
+          stroke-width="11" stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <path d="M76 17 H94 V7"
+          fill="none" stroke="#36C5F0"
+          stroke-width="4" stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <circle cx="94" cy="5" r="5" fill="#36C5F0"/>
+  </g>
+
+  <text x="145" y="76"
+        fill="#EAF1F8"
+        font-family="Space Grotesk, Inter, system-ui, sans-serif"
+        font-size="48"
+        font-weight="700"
+        letter-spacing="1.5">BIT BYTE CODE</text>
+
+  <text x="148" y="108"
+        fill="#9AAFC3"
+        font-family="Inter, system-ui, sans-serif"
+        font-size="15"
+        font-weight="500"
+        letter-spacing="1.8">TECNOLOGIA, IA E ENGENHARIA SEM FRONTEIRAS.</text>
+
+  <text x="148" y="137"
+        fill="#36C5F0"
+        font-family="JetBrains Mono, monospace"
+        font-size="11"
+        font-weight="500"
+        letter-spacing="2.2">EXPLORE · BUILD · APPLY · SHARE</text>
+
+  <text x="785" y="157"
+        text-anchor="end"
+        fill="#9AAFC3"
+        font-family="Inter, system-ui, sans-serif"
+        font-size="9"
+        letter-spacing="2">BY RAFAEL HALAV</text>
+</svg>

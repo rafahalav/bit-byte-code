@@ -1,0 +1,34 @@
+{{ define "main" }}
+<section class="page-section search-page">
+  <div class="container search-container">
+
+    <span class="section-label">BIT BYTE CODE / EXPLORAR</span>
+    <h1>Buscar <span>conhecimento.</span></h1>
+
+    <p class="search-intro">
+      Encontre artigos, experiências e conteúdos por assunto,
+      tecnologia ou palavra-chave.
+    </p>
+
+    <div class="search-box">
+      <label for="article-search">O que você está procurando?</label>
+      <input
+        id="article-search"
+        type="search"
+        placeholder="Ex.: Python, inteligência artificial, Linux..."
+        autocomplete="off"
+        aria-describedby="search-status"
+        data-index-url="{{ "search.json" | relURL }}"
+      >
+      <span class="search-hint">A pesquisa considera títulos, descrições, categorias e tags.</span>
+    </div>
+
+    <p id="search-status" class="search-status" role="status" aria-live="polite">
+      Carregando índice de artigos...
+    </p>
+
+    <div id="search-results" class="search-results"></div>
+
+  </div>
+</section>
+{{ end }}

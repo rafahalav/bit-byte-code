@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 120 120"
+     role="img"
+     aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Bit Byte Code</title>
+  <desc id="logo-desc">Símbolo geométrico B com referências a circuitos digitais.</desc>
+
+  <defs>
+    <linearGradient id="blue-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2589FF"/>
+      <stop offset="100%" stop-color="#36C5F0"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M31 20 V100"
+        fill="none" stroke="url(#blue-gradient)"
+        stroke-width="12" stroke-linecap="round"/>
+
+  <path d="M36 27 H65
+           C87 27 89 57 65 59
+           H36
+           M36 59 H70
+           C96 59 96 93 70 93
+           H36"
+        fill="none" stroke="url(#blue-gradient)"
+        stroke-width="11" stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M76 27 H94 V17"
+        fill="none" stroke="#36C5F0"
+        stroke-width="4" stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <circle cx="94" cy="15" r="5" fill="#36C5F0"/>
+  <circle cx="94" cy="15" r="2" fill="#071321"/>
+</svg>

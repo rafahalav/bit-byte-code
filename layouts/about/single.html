@@ -1,0 +1,15 @@
+{{ define "main" }}
+<section class="page-section about-page">
+  <div class="container about-page-header">
+    <span class="section-label">BIT BYTE CODE / SOBRE</span>
+    <h1>{{ .Title }}</h1>
+    <p class="article-description">{{ .Description }}</p>
+  </div>
+
+  <div class="container about-page-content">
+    <div class="article-body">
+      {{ .Content }}
+    </div>
+  </div>
+</section>
+{{ end }}

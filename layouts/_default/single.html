@@ -1,0 +1,118 @@
+{{ define "main" }}
+
+<article class="article-page">
+  <header class="article-header">
+    <div class="container article-header-inner">
+
+      <a class="article-back" href="{{ "/#artigos" | relURL }}">
+        ← Voltar aos artigos
+      </a>
+
+      <div class="article-categories">
+        {{ range .Params.categories }}
+          <a href="{{ printf "/categories/%s/" (. | urlize) | relURL }}">
+            {{ . }}
+          </a>
+        {{ end }}
+      </div>
+
+      <h1>{{ .Title }}</h1>
+
+      {{ with .Description }}
+        <p class="article-description">{{ . }}</p>
+      {{ end }}
+
+      <div class="article-meta">
+        <span>{{ .Date.Format "02 de January de 2006" }}</span>
+        <span>{{ .ReadingTime }} min de leitura</span>
+        <span>{{ .WordCount }} palavras</span>
+      </div>
+
+      <div class="article-author">
+        <span class="author-indicator"></span>
+        Por Rafael Halav
+      </div>
+
+    </div>
+  </header>
+
+  <div class="container article-layout">
+
+    <aside class="article-sidebar">
+      {{ if .TableOfContents }}
+        <div class="toc-panel">
+          <span class="section-label">NESTE ARTIGO</span>
+          {{ .TableOfContents }}
+        </div>
+      {{ end }}
+    </aside>
+
+    <div class="article-main">
+
+      <div class="article-body">
+        {{ .Content }}
+      </div>
+
+      {{ with .Params.tags }}
+        <div class="article-tags">
+          <span>ASSUNTOS:</span>
+          {{ range . }}
+            <a href="{{ printf "/tags/%s/" (. | urlize) | relURL }}">
+              #{{ . }}
+            </a>
+          {{ end }}
+        </div>
+      {{ end }}
+
+      <div class="article-signature">
+        <span>EXPLORE · BUILD · APPLY · SHARE</span>
+        <strong>BIT BYTE CODE</strong>
+      </div>
+
+      {{ $related := site.RegularPages.Related . | first 3 }}
+
+      {{ with $related }}
+        <section class="related-section">
+          <span class="section-label">CONTINUE EXPLORANDO</span>
+          <h2>Artigos relacionados</h2>
+
+          <div class="related-grid">
+            {{ range . }}
+              <article class="related-card">
+                <span class="article-date">
+                  {{ .Date.Format "02/01/2006" }}
+                </span>
+                <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                <p>{{ .Description | default .Summary | plainify | truncate 120 }}</p>
+                <a class="article-link" href="{{ .RelPermalink }}">
+                  Ler artigo ↗
+                </a>
+              </article>
+            {{ end }}
+          </div>
+        </section>
+      {{ end }}
+
+      <nav class="article-navigation" aria-label="Navegação entre artigos">
+        {{ with .PrevInSection }}
+          <a href="{{ .RelPermalink }}">
+            <span>ARTIGO ANTERIOR</span>
+            <strong>← {{ .Title }}</strong>
+          </a>
+        {{ else }}
+          <span></span>
+        {{ end }}
+
+        {{ with .NextInSection }}
+          <a href="{{ .RelPermalink }}" class="next-article">
+            <span>PRÓXIMO ARTIGO</span>
+            <strong>{{ .Title }} →</strong>
+          </a>
+        {{ end }}
+      </nav>
+
+    </div>
+  </div>
+</article>
+
+{{ end }}

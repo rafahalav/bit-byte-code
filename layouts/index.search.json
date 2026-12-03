@@ -1,0 +1,14 @@
+{{- $pages := where site.RegularPages "Section" "posts" -}}
+{{- $items := slice -}}
+{{- range $pages -}}
+  {{- $item := dict
+    "title" .Title
+    "url" .RelPermalink
+    "description" (.Description | default (.Summary | plainify))
+    "date" (.Date.Format "2006-01-02")
+    "categories" (.Params.categories | default (slice))
+    "tags" (.Params.tags | default (slice))
+  -}}
+  {{- $items = $items | append $item -}}
+{{- end -}}
+{{- $items | jsonify -}}

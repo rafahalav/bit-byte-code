@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="page-section">
+  <div class="container">
+    <span class="section-label">BIT BYTE CODE / ARQUIVO</span>
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<div class="page-content">{{ . }}</div>{{ end }}
+
+    <div class="article-grid">
+      {{ range .Pages }}
+        <article class="article-card">
+          <span class="article-date">{{ .Date.Format "02/01/2006" }}</span>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p>{{ .Summary | plainify | truncate 150 }}</p>
+          <a class="article-link" href="{{ .RelPermalink }}">Ler artigo ↗</a>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

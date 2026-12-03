@@ -1,0 +1,21 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+
+    <div>
+      <span class="footer-brand">BIT BYTE CODE</span>
+      <p>Conhecimento técnico aplicado à prática.</p>
+    </div>
+
+    <div class="footer-meta">
+      <span>EXPLORE · BUILD · APPLY · SHARE</span>
+      <span>BY RAFAEL HALAV</span>
+      <span>© {{ now.Year }} Bit Byte Code</span>
+    </div>
+
+  </div>
+</footer>
+
+{{ with resources.Get "js/main.js" }}
+  {{ $script := . | minify | fingerprint }}
+  <script src="{{ $script.RelPermalink }}" defer></script>
+{{ end }}
