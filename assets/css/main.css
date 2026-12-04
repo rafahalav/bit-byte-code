@@ -248,10 +248,8 @@ button {
 }
 
 .editorial-section {
-  background-color: #091827;
-  background-image:
-    linear-gradient(rgba(7, 19, 33, .48), rgba(7, 19, 33, .62)),
-    url("/images/banners/knowledge-ocean-banner.png");
+  background-color: #DDF5FA;
+  background-image: url("/images/banners/knowledge-iceberg-banner.png");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -1795,8 +1793,8 @@ button {
   border-color: rgba(190, 158, 255, .42);
   background: linear-gradient(
     145deg,
-    rgba(77, 52, 122, .97),
-    rgba(37, 29, 72, .98)
+    rgba(90, 64, 136, .97),
+    rgba(48, 36, 81, .98)
   );
 }
 
@@ -2044,20 +2042,7 @@ button {
 /* BIT BYTE CODE — GLACIAL OCEAN SECTION 01
    Iceberg, cyan and arctic white atmosphere */
 
-.editorial-section {
-  background-color: #DDF5FA;
-  background-image:
-    linear-gradient(
-      110deg,
-      rgba(239, 251, 253, .91) 0%,
-      rgba(220, 246, 251, .84) 48%,
-      rgba(188, 232, 243, .76) 100%
-    ),
-    url("/images/banners/knowledge-ocean-banner.png");
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-}
+
 
 .editorial-section .section-label {
   color: #167D9B;
@@ -2076,3 +2061,176 @@ button {
 }
 
 /* END GLACIAL OCEAN SECTION 01 */
+
+
+/* CATEGORY CARDS — FULL CLICKABLE AREA */
+.category-grid > a.category-card {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* BIT BYTE CODE — LABORATORY PROJECT CARDS */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 42px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 28px;
+  color: #E8F3FA;
+  text-decoration: none;
+  background: rgba(5, 17, 30, .78);
+  border: 1px solid rgba(91, 178, 216, .22);
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+  transition:
+    transform .25s ease,
+    border-color .25s ease,
+    background-color .25s ease;
+}
+
+.project-card:hover {
+  color: #E8F3FA;
+  text-decoration: none;
+  transform: translateY(-4px);
+  border-color: rgba(76, 202, 235, .65);
+  background: rgba(8, 29, 47, .94);
+}
+
+.project-card__number {
+  margin-bottom: 16px;
+  color: #58C8E8;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.project-card h3 {
+  margin: 0 0 12px;
+  color: #F2F8FC;
+  font-size: 1.25rem;
+}
+
+.project-card p {
+  margin: 0 0 24px;
+  color: #B5C8D8;
+  font-size: .92rem;
+  line-height: 1.75;
+}
+
+.project-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  color: #64D4EF;
+  font-size: .86rem;
+  font-weight: 600;
+}
+
+.project-card:focus-visible {
+  outline: 2px solid #64D4EF;
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 30px;
+  }
+
+  .project-card {
+    padding: 24px;
+  }
+}
+
+/* END LABORATORY PROJECT CARDS */
+
+/* LABORATORY — PROJECT COVER IMAGES */
+
+.project-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.project-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  object-position: center;
+  border-bottom: 1px solid rgba(91, 178, 216, .22);
+}
+
+.project-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 28px;
+}
+
+@media (max-width: 700px) {
+  .project-card__body {
+    padding: 24px;
+  }
+}
+
+/* END PROJECT COVER IMAGES */
+
+
+
+/* ARTICLE COVERS — 16:9 RESPONSIVE */
+
+.article-card__cover-link {
+  display: block;
+  overflow: hidden;
+  margin: -30px -30px 24px;
+  border-radius: var(--editorial-radius) var(--editorial-radius) 0 0;
+}
+
+.article-card__cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+
+.article-card:hover .article-card__cover {
+  transform: scale(1.025);
+}
+
+.article-cover {
+  width: 100%;
+  margin: 34px 0 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--editorial-radius);
+  background: var(--surface);
+}
+
+.article-cover img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .article-card__cover-link {
+    margin: -25px -25px 22px;
+  }
+
+  .article-cover {
+    margin-top: 26px;
+  }
+}
+
+/* END ARTICLE COVERS */

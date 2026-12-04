@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+ viewBox="0 0 360 190" role="img" aria-hidden="true">
+
+<defs>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#36C5F0"/>
+    <stop offset="1" stop-color="#2589FF"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2589FF" stop-opacity=".30"/>
+    <stop offset="1" stop-color="#36C5F0" stop-opacity=".04"/>
+  </linearGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+
+<g>
+<g filter="url(#glow)">
+  <rect x="50" y="30" width="260" height="135" rx="9"
+        fill="url(#glass)" stroke="#2589FF" stroke-width="2"/>
+  <path d="M50 58 H310" stroke="#36C5F0" opacity=".65"/>
+  <circle cx="68" cy="45" r="4" fill="#36C5F0"/>
+  <circle cx="83" cy="45" r="4" fill="#2589FF"/>
+  <circle cx="98" cy="45" r="4" fill="#9AAFC3"/>
+</g>
+<g fill="none" stroke="url(#blue)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 83 L94 105 L120 127"/>
+  <path d="M240 83 L266 105 L240 127"/>
+  <path d="M204 75 L174 135"/>
+</g>
+<g fill="none" stroke="#36C5F0" stroke-width="2" opacity=".55">
+  <path d="M25 90 H45 V110 H25 M315 115 H335 V135 H315"/>
+  <path d="M180 20 V8 H210"/>
+</g>
+<g fill="#36C5F0">
+  <circle cx="25" cy="90" r="3"/><circle cx="335" cy="135" r="3"/>
+  <circle cx="210" cy="8" r="3"/>
+</g>
+</g>
+</svg>

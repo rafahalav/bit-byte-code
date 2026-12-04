@@ -4,9 +4,14 @@
   <header class="article-header">
     <div class="container article-header-inner">
 
-      <a class="article-back" href="{{ "/#artigos" | relURL }}">
-        ← Voltar aos artigos
-      </a>
+      {{ with .Params.categories }}
+        {{ $category := index . 0 }}
+        <a class="article-back" href="{{ printf "/categories/%s/" ($category | urlize) | relURL }}">
+          ← Voltar para {{ $category }}
+        </a>
+      {{ else }}
+        <a class="article-back" href="{{ "/" | relURL }}">← Voltar para Home</a>
+      {{ end }}
 
       <div class="article-categories">
         {{ range .Params.categories }}
@@ -32,6 +37,16 @@
         <span class="author-indicator"></span>
         Por Rafael Halav
       </div>
+
+      {{ with .Params.cover }}
+        <figure class="article-cover">
+          <img
+            src="{{ . | relURL }}"
+            alt="Capa do artigo: {{ $.Title }}"
+            loading="eager"
+          >
+        </figure>
+      {{ end }}
 
     </div>
   </header>

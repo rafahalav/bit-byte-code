@@ -51,6 +51,7 @@
   {{ $aiBanner := resources.Get "images/banners/ai-banner.png" }}
   {{ $softwareBanner := resources.Get "images/banners/software-banner.png" }}
   {{ $engineeringBanner := resources.Get "images/banners/engineering-banner.png" }}
+  {{ $dataAutomationBanner := resources.Get "images/banners/data-automation-banner.png" }}
 
   <div class="container">
 
@@ -64,45 +65,53 @@
 
     <div class="category-grid">
 
-      <article class="category-card">
+      <a class="category-card" href="{{ "categories/inteligência-artificial/" | relURL }}">
         <span class="card-number">01</span>
         <div class="category-visual"><img src="{{ $aiBanner.RelPermalink }}" class="category-banner" alt="Banner de inteligência artificial" loading="lazy"></div>
         <h3>Inteligência Artificial</h3>
         <p>Modelos de linguagem, IA generativa, APIs e aplicações híbridas.</p>
         <span class="card-arrow">↗</span>
-      </article>
+      </a>
 
-      <article class="category-card">
+      <a class="category-card" href="{{ "categories/desenvolvimento/" | relURL }}">
         <span class="card-number">02</span>
         <div class="category-visual"><img src="{{ $softwareBanner.RelPermalink }}" class="category-banner" alt="Banner de desenvolvimento de software" loading="lazy"></div>
         <h3>Desenvolvimento</h3>
         <p>Python, arquitetura de software, automação e engenharia de código.</p>
         <span class="card-arrow">↗</span>
-      </article>
+      </a>
 
-      <article class="category-card">
+      <a class="category-card" href="{{ "categories/linux-e-open-source/" | relURL }}">
         <span class="card-number">03</span>
         <div class="category-visual"><img src="{{ $linuxBanner.RelPermalink }}" class="category-banner" alt="Banner Linux e Open Source" loading="lazy"></div>
         <h3>Linux & Open Source</h3>
         <p>Sistemas, ferramentas livres, infraestrutura e ambientes de desenvolvimento.</p>
         <span class="card-arrow">↗</span>
-      </article>
+      </a>
 
-      <article class="category-card">
+      <a class="category-card" href="{{ "categories/engenharia-e-infraestrutura/" | relURL }}">
         <span class="card-number">04</span>
         <div class="category-visual"><img src="{{ $engineeringBanner.RelPermalink }}" class="category-banner" alt="Banner de engenharia e infraestrutura" loading="lazy"></div>
         <h3>Engenharia & Infraestrutura</h3>
         <p>Telecomunicações, redes, sistemas elétricos e automação.</p>
         <span class="card-arrow">↗</span>
-      </article>
+      </a>
 
-      <article class="category-card">
+      <a class="category-card" href="{{ "categories/dados-e-automacao/" | relURL }}">
         <span class="card-number">05</span>
+        <div class="category-visual"><img src="{{ $dataAutomationBanner.RelPermalink }}" class="category-banner" alt="Banner de dados e automação" loading="lazy"></div>
+        <h3>Dados & Automação</h3>
+        <p>Análise de dados, Python, integração de sistemas e automação de processos.</p>
+        <span class="card-arrow">↗</span>
+      </a>
+
+      <a class="category-card" href="{{ "categories/seguranca-e-pesquisa/" | relURL }}">
+        <span class="card-number">06</span>
         <div class="category-visual"><img src="{{ $securityBanner.RelPermalink }}" class="category-banner" alt="Banner de segurança digital e pesquisa" loading="lazy"></div>
         <h3>Segurança & Pesquisa</h3>
         <p>Auditoria de código, análise técnica, segurança e experimentação.</p>
         <span class="card-arrow">↗</span>
-      </article>
+      </a>
 
     </div>
   </div>
@@ -123,8 +132,18 @@
 
     {{ if $posts }}
       <div class="article-grid">
-        {{ range first 3 $posts }}
+        {{ range first 3 (sort $posts "Date" "desc") }}
           <article class="article-card">
+            {{ with .Params.cover }}
+              <a class="article-card__cover-link" href="{{ $.RelPermalink }}">
+                <img
+                  class="article-card__cover"
+                  src="{{ . | relURL }}"
+                  alt="Capa do artigo: {{ $.Title }}"
+                  loading="lazy"
+                >
+              </a>
+            {{ end }}
             <span class="article-date">{{ .Date.Format "02/01/2006" }}</span>
             <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
             <p>{{ .Summary | plainify | truncate 150 }}</p>
@@ -158,15 +177,117 @@
 </section>
 
 <section class="projects-section" id="projetos">
-  <div class="container projects-content">
-    <div>
-      <span class="section-label">04 / LABORATÓRIO</span>
-      <h2>Ideias transformadas<br>em <span>projetos reais.</span></h2>
+  <div class="container">
+    <div class="projects-content">
+      <div>
+        <span class="section-label">04 / LABORATÓRIO</span>
+        <h2>Ideias transformadas<br>em <span>projetos reais.</span></h2>
+      </div>
+      <p>
+        Desenvolvimento, testes, aprendizados e soluções construídas
+        com ferramentas abertas e conhecimento aplicado.
+      </p>
     </div>
-    <p>
-      Desenvolvimento, testes, aprendizados e soluções construídas
-      com ferramentas abertas e conhecimento aplicado.
-    </p>
+
+    <div class="project-grid">
+
+      <a class="project-card"
+         href="https://github.com/rafahalav/cipher-audit"
+         target="_blank" rel="noopener noreferrer">
+        <img class="project-card__image" src="https://raw.githubusercontent.com/rafahalav/cipher-audit/main/assets/cipher-audit-banner.png" alt="Capa do projeto Cipher Audit" loading="lazy" decoding="async">
+        <div class="project-card__body">
+
+        <span class="project-card__number">01 / SECURITY</span>
+        <h3>Cipher Audit</h3>
+        <p>
+          Auditoria automatizada de segurança Linux com análise de
+          vulnerabilidades e geração de relatórios estruturados por IA híbrida.
+        </p>
+        <span class="project-card__link">Explorar projeto <span aria-hidden="true">↗</span></span>
+              </div>
+</a>
+
+      <a class="project-card"
+         href="https://github.com/rafahalav/cipher-ia-v2"
+         target="_blank" rel="noopener noreferrer">
+        <img class="project-card__image" src="https://raw.githubusercontent.com/rafahalav/cipher-ia-v2/main/assets/banner.png" alt="Capa do projeto Cipher IA v2" loading="lazy" decoding="async">
+        <div class="project-card__body">
+
+        <span class="project-card__number">02 / CYBERSECURITY</span>
+        <h3>Cipher IA v2</h3>
+        <p>
+          Assistente de cibersegurança com arquitetura híbrida,
+          combinando processamento local com Ollama e recursos em nuvem via Groq.
+        </p>
+        <span class="project-card__link">Explorar projeto <span aria-hidden="true">↗</span></span>
+              </div>
+</a>
+
+      <a class="project-card"
+         href="https://github.com/rafahalav/electric-reports"
+         target="_blank" rel="noopener noreferrer">
+        <img class="project-card__image" src="https://raw.githubusercontent.com/rafahalav/electric-reports/main/assets/electric-reports-banner.png" alt="Capa do projeto Electric Reports" loading="lazy" decoding="async">
+        <div class="project-card__body">
+
+        <span class="project-card__number">03 / ENGINEERING</span>
+        <h3>Electric Reports</h3>
+        <p>
+          Sistema em C para análise de medições elétricas trifásicas,
+          organização de dados de campo e suporte a relatórios técnicos.
+        </p>
+        <span class="project-card__link">Explorar projeto <span aria-hidden="true">↗</span></span>
+              </div>
+</a>
+
+      <a class="project-card"
+         href="https://github.com/rafahalav/pai-code-reviewer"
+         target="_blank" rel="noopener noreferrer">
+        <img class="project-card__image" src="https://raw.githubusercontent.com/rafahalav/pai-code-reviewer/main/assets/pai-code-reviewer-banner.png" alt="Capa do projeto PAI Code Reviewer" loading="lazy" decoding="async">
+        <div class="project-card__body">
+
+        <span class="project-card__number">04 / SOFTWARE QUALITY</span>
+        <h3>PAI Code Reviewer</h3>
+        <p>
+          Revisão de código Python assistida por IA, com análise de bugs,
+          segurança, desempenho e conformidade com PEP 8.
+        </p>
+        <span class="project-card__link">Explorar projeto <span aria-hidden="true">↗</span></span>
+              </div>
+</a>
+
+      <a class="project-card"
+         href="https://github.com/rafahalav/pixelforge-ai"
+         target="_blank" rel="noopener noreferrer">
+        <img class="project-card__image" src="https://raw.githubusercontent.com/rafahalav/pixelforge-ai/main/assets/pixelforge-banner.png" alt="Capa do projeto PixelForge AI" loading="lazy" decoding="async">
+        <div class="project-card__body">
+
+        <span class="project-card__number">05 / GENERATIVE AI</span>
+        <h3>PixelForge AI</h3>
+        <p>
+          Aplicação de geração e gerenciamento de imagens com FLUX.1 Schnell
+          por meio da infraestrutura Cloudflare Workers AI.
+        </p>
+        <span class="project-card__link">Explorar projeto <span aria-hidden="true">↗</span></span>
+              </div>
+</a>
+
+      <a class="project-card"
+         href="https://github.com/rafahalav/textforge-ai"
+         target="_blank" rel="noopener noreferrer">
+        <img class="project-card__image" src="https://raw.githubusercontent.com/rafahalav/textforge-ai/main/assets/textforge-banner.png" alt="Capa do projeto TextForge AI" loading="lazy" decoding="async">
+        <div class="project-card__body">
+
+        <span class="project-card__number">06 / AI LABORATORY</span>
+        <h3>TextForge AI</h3>
+        <p>
+          Laboratório pessoal de IA generativa para criação e edição de textos,
+          com interface Streamlit e integração com modelos via Groq.
+        </p>
+        <span class="project-card__link">Explorar projeto <span aria-hidden="true">↗</span></span>
+              </div>
+</a>
+
+    </div>
   </div>
 </section>
 

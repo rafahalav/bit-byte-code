@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+ viewBox="0 0 360 190" role="img" aria-hidden="true">
+
+<defs>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#36C5F0"/>
+    <stop offset="1" stop-color="#2589FF"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2589FF" stop-opacity=".30"/>
+    <stop offset="1" stop-color="#36C5F0" stop-opacity=".04"/>
+  </linearGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+
+<g>
+<g fill="none" stroke="url(#blue)" stroke-width="2">
+  <path d="M45 112 L100 65 L158 96 L215 45 L300 83"/>
+  <path d="M45 112 L105 150 L158 96 L220 145 L300 83"/>
+  <path d="M100 65 L105 150 M215 45 L220 145"/>
+  <path d="M158 96 L158 30 M158 96 L325 150" opacity=".45"/>
+  <circle cx="45" cy="112" r="7" fill="#071321"/>
+  <circle cx="100" cy="65" r="8" fill="#071321"/>
+  <circle cx="105" cy="150" r="7" fill="#071321"/>
+  <circle cx="215" cy="45" r="8" fill="#071321"/>
+  <circle cx="220" cy="145" r="7" fill="#071321"/>
+  <circle cx="300" cy="83" r="9" fill="#071321"/>
+  <circle cx="158" cy="96" r="19" fill="url(#glass)" filter="url(#glow)"/>
+  <circle cx="158" cy="96" r="9" fill="#36C5F0" stroke="none"/>
+  <circle cx="158" cy="30" r="4" fill="#36C5F0"/>
+  <circle cx="325" cy="150" r="4" fill="#36C5F0"/>
+</g>
+<g fill="none" stroke="#36C5F0" opacity=".35">
+  <circle cx="158" cy="96" r="37" stroke-dasharray="3 7"/>
+  <circle cx="158" cy="96" r="57" stroke-dasharray="2 10"/>
+</g>
+<g fill="#9AAFC3" opacity=".7">
+  <circle cx="25" cy="40" r="2"/><circle cx="330" cy="35" r="2"/>
+  <circle cx="270" cy="170" r="2"/><circle cx="75" cy="180" r="2"/>
+</g>
+</g>
+</svg>

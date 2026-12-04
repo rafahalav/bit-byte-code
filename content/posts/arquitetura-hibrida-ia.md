@@ -2,6 +2,7 @@
 title = "Construindo aplicações de IA com arquitetura híbrida: como combinar recursos locais e APIs sem depender de uma GPU dedicada"
 date = 2026-12-02T23:00:00-03:00
 draft = false
+cover = "/images/articles/arquitetura-hibrida-ia.png"
 description = "Entenda como projetar aplicações de inteligência artificial combinando processamento local, APIs externas e uma camada de orquestração em Python."
 categories = ["Inteligência Artificial"]
 tags = ["Python", "IA", "Arquitetura", "APIs", "Linux", "Infraestrutura", "Open Source"]

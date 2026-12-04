@@ -1,13 +1,26 @@
+
 {{ define "main" }}
 <section class="page-section">
   <div class="container">
+    <a class="article-back" href="{{ "/" | relURL }}">← Voltar para Home</a>
     <span class="section-label">BIT BYTE CODE / ARQUIVO</span>
     <h1>{{ .Title }}</h1>
     {{ with .Content }}<div class="page-content">{{ . }}</div>{{ end }}
 
     <div class="article-grid">
       {{ range .Pages }}
+        {{ $article := . }}
         <article class="article-card">
+          {{ with .Params.cover }}
+            <a class="article-card__cover-link" href="{{ $article.RelPermalink }}">
+              <img
+                class="article-card__cover"
+                src="{{ . | relURL }}"
+                alt="Capa do artigo: {{ $article.Title }}"
+                loading="lazy"
+              >
+            </a>
+          {{ end }}
           <span class="article-date">{{ .Date.Format "02/01/2006" }}</span>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
           <p>{{ .Summary | plainify | truncate 150 }}</p>
