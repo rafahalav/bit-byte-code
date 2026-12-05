@@ -135,6 +135,10 @@
     inactivityTimer = setTimeout(() => {
       setState("sleep");
     }, INACTIVITY_LIMIT);
+
+    if (mobile.matches && state !== "sleep") {
+      scheduleMobileWander();
+    }
   }
 
   function clampPosition(x, y) {
