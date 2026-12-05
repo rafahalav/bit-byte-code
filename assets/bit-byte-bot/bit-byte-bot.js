@@ -135,6 +135,27 @@
     }
   }
 
+  let lastMobileScrollY = window.scrollY;
+
+  function onMobileScroll() {
+    if (hidden || !mobile.matches || reducedMotion.matches) return;
+
+    const currentY = window.scrollY;
+    const distance = currentY - lastMobileScrollY;
+
+    if (Math.abs(distance) < 100) return;
+
+    lastMobileScrollY = currentY;
+
+    const rightPosition = window.innerWidth - bot.offsetWidth - 12;
+    const nextY = distance > 0
+      ? 20
+      : window.innerHeight - bot.offsetHeight - 20;
+
+    target = clampPosition(rightPosition, nextY);
+    scheduleMove();
+  }
+
   function onPointerMove(event) {
     if (hidden || mobile.matches || reducedMotion.matches) return;
 
@@ -238,6 +259,10 @@
     passive: true
   });
 
+  window.addEventListener("scroll", onMobileScroll, {
+    passive: true
+  });
+
   document.addEventListener("pointerdown", () => {
     if (!hidden) resetInactivity();
   }, { passive: true });
@@ -265,6 +290,14 @@
   if (mobile.matches || reducedMotion.matches) {
     bot.style.right = "12px";
     bot.style.bottom = "12px";
+  }
+
+  if (mobile.matches) {
+    position = clampPosition(
+      window.innerWidth - bot.offsetWidth - 12,
+      window.innerHeight - bot.offsetHeight - 12
+    );
+    target = { ...position };
   }
 
   setState("idle");
