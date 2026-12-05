@@ -10,6 +10,10 @@
 
   if (!sprite || !toggle || !reopen) return;
 
+  sprite.setAttribute("role", "button");
+  sprite.setAttribute("tabindex", "0");
+  sprite.setAttribute("aria-label", "Interagir com Bit Byte Bot");
+
   const base = bot.dataset.base || "/images/bit-byte-bot/";
 
   const frames = {
@@ -40,6 +44,9 @@
   let frameTimer = null;
   let inactivityTimer = null;
   let movementTimer = null;
+  let idleMoveTimer = null;
+  let mobileStateTimer = null;
+  let reactTimer = null;
   let animationFrame = null;
   let hidden = false;
   let lastPointer = null;
@@ -65,6 +72,23 @@
   function setState(nextState) {
     if (hidden || !frames[nextState]) return;
 
+    if (mobile.matches) {
+      clearTimeout(reactTimer);
+      clearTimeout(mobileStateTimer);
+
+      if (nextState === "sleep") {
+        clearTimeout(idleMoveTimer);
+        clearTimeout(movementTimer);
+
+        if (animationFrame) {
+          cancelAnimationFrame(animationFrame);
+          animationFrame = null;
+        }
+
+        target = { ...position };
+      }
+    }
+
     state = nextState;
     frameIndex = 0;
 
@@ -81,11 +105,19 @@
     }
 
     if (nextState === "react") {
-      setTimeout(() => {
+      const timer = setTimeout(() => {
         if (!hidden && state === "react") {
           setState("idle");
+
+          if (mobile.matches) {
+            scheduleMobileWander();
+          }
         }
       }, 1500);
+
+      if (mobile.matches) {
+        reactTimer = timer;
+      }
     }
   }
 
@@ -93,6 +125,12 @@
     clearTimeout(inactivityTimer);
 
     if (hidden) return;
+
+    if (mobile.matches) {
+      clearTimeout(idleMoveTimer);
+      clearTimeout(mobileStateTimer);
+      clearTimeout(reactTimer);
+    }
 
     inactivityTimer = setTimeout(() => {
       setState("sleep");
@@ -135,10 +173,73 @@
     }
   }
 
+  function getRandomMobilePosition() {
+    const margin = 12;
+
+    const maxX = Math.max(
+      margin,
+      window.innerWidth - bot.offsetWidth - margin
+    );
+
+    const maxY = Math.max(
+      margin,
+      window.innerHeight - bot.offsetHeight - margin
+    );
+
+    return clampPosition(
+      margin + Math.random() * (maxX - margin),
+      margin + Math.random() * (maxY - margin)
+    );
+  }
+
+  function scheduleMobileWander() {
+    clearTimeout(idleMoveTimer);
+
+    if (hidden || !mobile.matches || reducedMotion.matches || state === "sleep") {
+      return;
+    }
+
+    const delay = 10000 + Math.random() * 8000;
+
+    idleMoveTimer = setTimeout(() => {
+      if (hidden || !mobile.matches || reducedMotion.matches || state === "sleep") {
+        return;
+      }
+
+      target = getRandomMobilePosition();
+      scheduleMove();
+
+      setState("walk");
+
+      clearTimeout(mobileStateTimer);
+
+      mobileStateTimer = setTimeout(() => {
+        if (hidden || !mobile.matches || state !== "walk") {
+          scheduleMobileWander();
+          return;
+        }
+
+        setState("curious");
+
+        mobileStateTimer = setTimeout(() => {
+          if (!hidden && mobile.matches && state === "curious") {
+            setState("idle");
+          }
+
+          scheduleMobileWander();
+        }, 1300);
+
+      }, 1100);
+
+    }, delay);
+  }
+
   let lastMobileScrollY = window.scrollY;
 
   function onMobileScroll() {
     if (hidden || !mobile.matches || reducedMotion.matches) return;
+
+    resetInactivity();
 
     const currentY = window.scrollY;
     const distance = currentY - lastMobileScrollY;
@@ -154,6 +255,7 @@
 
     target = clampPosition(rightPosition, nextY);
     scheduleMove();
+    scheduleMobileWander();
   }
 
   function onPointerMove(event) {
@@ -213,6 +315,9 @@
     stopFrames();
     clearTimeout(inactivityTimer);
     clearTimeout(movementTimer);
+    clearTimeout(idleMoveTimer);
+    clearTimeout(mobileStateTimer);
+    clearTimeout(reactTimer);
 
     if (animationFrame) {
       cancelAnimationFrame(animationFrame);
@@ -230,6 +335,7 @@
 
     setState("idle");
     resetInactivity();
+    scheduleMobileWander();
   }
 
   function onPageClick(event) {
@@ -250,6 +356,32 @@
     resetInactivity();
   }
 
+  function onBotTap(event) {
+    if (!mobile.matches || hidden) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+
+    setState("react");
+    resetInactivity();
+
+    target = getRandomMobilePosition();
+    scheduleMove();
+    scheduleMobileWander();
+  }
+
+  function onBotKeydown(event) {
+    if (
+      !mobile.matches ||
+      (event.key !== "Enter" && event.key !== " ")
+    ) return;
+
+    onBotTap(event);
+  }
+
+  sprite.addEventListener("click", onBotTap);
+  sprite.addEventListener("keydown", onBotKeydown);
+
   toggle.addEventListener("click", hideBot);
   reopen.addEventListener("click", showBot);
 
@@ -263,8 +395,30 @@
     passive: true
   });
 
-  document.addEventListener("pointerdown", () => {
-    if (!hidden) resetInactivity();
+  document.addEventListener("pointerdown", (event) => {
+    if (hidden) return;
+
+    resetInactivity();
+
+    if (!mobile.matches || reducedMotion.matches) return;
+
+    const element = event.target instanceof Element
+      ? event.target
+      : null;
+
+    if (
+      element &&
+      element.closest(
+        "#bit-byte-bot, #bit-byte-bot-reopen, a, button, input, textarea, select, label, [role='button']"
+      )
+    ) {
+      return;
+    }
+
+    target = getRandomMobilePosition();
+    scheduleMove();
+    scheduleMobileWander();
+
   }, { passive: true });
 
   document.addEventListener("keydown", () => {
@@ -302,4 +456,5 @@
 
   setState("idle");
   resetInactivity();
+  scheduleMobileWander();
 })();

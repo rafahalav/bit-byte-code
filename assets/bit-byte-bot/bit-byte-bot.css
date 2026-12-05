@@ -143,3 +143,12 @@
     will-change: auto;
   }
 }
+
+/* Interação direta com o mascote em dispositivos móveis */
+@media (max-width: 600px), (pointer: coarse) {
+  #bit-byte-bot .bot-sprite {
+    pointer-events: auto;
+    touch-action: manipulation;
+    cursor: pointer;
+  }
+}
