@@ -130,4 +130,8 @@
   </div>
 </article>
 
+{{ if eq .Section "posts" }}
+  {{ partial "bit-byte-bot.html" . }}
+{{ end }}
+
 {{ end }}

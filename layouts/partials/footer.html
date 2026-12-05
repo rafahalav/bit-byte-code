@@ -19,3 +19,10 @@
   {{ $script := . | minify | fingerprint }}
   <script src="{{ $script.RelPermalink }}" defer></script>
 {{ end }}
+
+{{ if and .IsPage (eq .Section "posts") }}
+  {{ with resources.Get "bit-byte-bot/bit-byte-bot.js" }}
+    {{ $botScript := . | minify | fingerprint }}
+    <script src="{{ $botScript.RelPermalink }}" defer></script>
+  {{ end }}
+{{ end }}

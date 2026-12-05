@@ -22,6 +22,13 @@
   <link rel="stylesheet" href="{{ $style.RelPermalink }}">
 {{ end }}
 
+{{ if and .IsPage (eq .Section "posts") }}
+  {{ with resources.Get "bit-byte-bot/bit-byte-bot.css" }}
+    {{ $botStyle := . | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $botStyle.RelPermalink }}">
+  {{ end }}
+{{ end }}
+
 {{ with .OutputFormats.Get "RSS" }}
 <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .RelPermalink }}">
 {{ end }}
