@@ -212,7 +212,7 @@
   }
 
   function onPageClick(event) {
-    if (hidden || mobile.matches) return;
+    if (hidden) return;
 
     const element = event.target instanceof Element
       ? event.target
