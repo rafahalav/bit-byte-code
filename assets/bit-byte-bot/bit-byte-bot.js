@@ -46,6 +46,8 @@
   let movementTimer = null;
   let idleMoveTimer = null;
   let mobileStateTimer = null;
+  let desktopWanderTimer = null;
+  let desktopStateTimer = null;
   let reactTimer = null;
   let animationFrame = null;
   let hidden = false;
@@ -87,6 +89,16 @@
 
         target = { ...position };
       }
+    } else if (nextState === "sleep") {
+      clearTimeout(desktopWanderTimer);
+      clearTimeout(desktopStateTimer);
+
+      if (animationFrame) {
+        cancelAnimationFrame(animationFrame);
+        animationFrame = null;
+      }
+
+      target = { ...position };
     }
 
     state = nextState;
@@ -130,6 +142,9 @@
       clearTimeout(idleMoveTimer);
       clearTimeout(mobileStateTimer);
       clearTimeout(reactTimer);
+    } else {
+      clearTimeout(desktopWanderTimer);
+      clearTimeout(desktopStateTimer);
     }
 
     inactivityTimer = setTimeout(() => {
@@ -138,6 +153,8 @@
 
     if (mobile.matches && state !== "sleep") {
       scheduleMobileWander();
+    } else if (!mobile.matches && state !== "sleep") {
+      scheduleDesktopWander();
     }
   }
 
@@ -194,6 +211,66 @@
       margin + Math.random() * (maxX - margin),
       margin + Math.random() * (maxY - margin)
     );
+  }
+
+  function getRandomDesktopPosition() {
+    const margin = 12;
+
+    const maxX = Math.max(
+      margin,
+      window.innerWidth - bot.offsetWidth - margin
+    );
+
+    const maxY = Math.max(
+      margin,
+      window.innerHeight - bot.offsetHeight - margin
+    );
+
+    return clampPosition(
+      margin + Math.random() * (maxX - margin),
+      margin + Math.random() * (maxY - margin)
+    );
+  }
+
+  function scheduleDesktopWander() {
+    clearTimeout(desktopWanderTimer);
+
+    if (hidden || mobile.matches || reducedMotion.matches || state === "sleep") {
+      return;
+    }
+
+    const delay = 10000 + Math.random() * 8000;
+
+    desktopWanderTimer = setTimeout(() => {
+      if (hidden || mobile.matches || reducedMotion.matches || state === "sleep") {
+        return;
+      }
+
+      target = getRandomDesktopPosition();
+      scheduleMove();
+      setState("walk");
+
+      clearTimeout(desktopStateTimer);
+
+      desktopStateTimer = setTimeout(() => {
+        if (hidden || mobile.matches || state !== "walk") {
+          scheduleDesktopWander();
+          return;
+        }
+
+        setState("curious");
+
+        desktopStateTimer = setTimeout(() => {
+          if (!hidden && !mobile.matches && state === "curious") {
+            setState("idle");
+          }
+
+          scheduleDesktopWander();
+        }, 1300);
+
+      }, 1100);
+
+    }, delay);
   }
 
   function scheduleMobileWander() {
@@ -322,6 +399,8 @@
     clearTimeout(idleMoveTimer);
     clearTimeout(mobileStateTimer);
     clearTimeout(reactTimer);
+    clearTimeout(desktopWanderTimer);
+    clearTimeout(desktopStateTimer);
 
     if (animationFrame) {
       cancelAnimationFrame(animationFrame);
