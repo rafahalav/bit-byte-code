@@ -21,6 +21,8 @@ Neste artigo, vamos explorar como estruturar uma auditoria de segurança em Linu
 ## 1. O que é uma auditoria de segurança em Linux?
 
 Uma auditoria de segurança consiste em avaliar sistematicamente as condições de um ambiente computacional, procurando identificar vulnerabilidades, configurações inadequadas, privilégios excessivos e outros fatores que possam comprometer sua segurança.
+![Auditoria de segurança em Linux](/images/articles/auditoria-seguranca-linux-ambiente.png)
+***Figura 1:** Estação de trabalho Linux com terminal exibindo informações de sistema, serviços e configurações.*
 
 Em um sistema Linux, essa avaliação pode envolver diferentes componentes:
 
@@ -43,6 +45,8 @@ Uma auditoria responsável precisa respeitar os limites estabelecidos, preservar
 ## 2. Identificando a superfície de ataque
 
 A superfície de ataque representa o conjunto de pontos pelos quais um sistema pode ser acessado ou potencialmente comprometido.
+![Superfície de ataque do Linux](/images/articles/superficie-ataque-linux.png)
+***Figura 2:** Diagrama exibindo interfaces de rede, serviços, portas, processos e pontos de acesso que fazem parte da superfície de ataque.*
 
 Serviços expostos, interfaces de rede, aplicações instaladas e mecanismos de acesso remoto fazem parte dessa superfície.
 
@@ -258,6 +262,8 @@ Esse procedimento permite comparar posteriormente o conteúdo do arquivo com o v
 A execução manual de verificações pode ser suficiente em ambientes pequenos, mas se torna repetitiva quando existem vários sistemas ou quando as auditorias precisam ocorrer periodicamente.
 
 Python permite organizar a coleta de informações, padronizar verificações e estruturar os resultados para análises posteriores.
+![Automação de auditoria com Python](/images/articles/automacao-auditoria-linux-python.png)
+***Figura 3:** Infográfico representando a coleta de informações, execução de verificações, organização dos dados e geração de resultados.*
 
 Um exemplo simples consiste em coletar informações básicas do sistema:
 
@@ -315,6 +321,8 @@ A automação deve ser previsível, documentada e, sempre que possível, utiliza
 ## 8. Classificação de riscos e priorização de vulnerabilidades
 
 Uma auditoria pode identificar diversos problemas, mas nem todos apresentam o mesmo nível de risco.
+![Classificação e priorização de riscos](/images/articles/matriz-classificacao-riscos-seguranca.png)
+***Figura 4:** Matriz visual com quatro níveis: crítico, alto, médio e baixo. Mostrar a relação entre impacto, probabilidade e exposição.*
 
 Por isso, a classificação dos achados é uma etapa essencial.
 
@@ -356,6 +364,8 @@ O objetivo da classificação não é apenas atribuir níveis de severidade, mas
 A coleta de informações representa apenas uma parte da auditoria. Para que os resultados possam ser utilizados, é necessário organizá-los em um documento claro, rastreável e tecnicamente fundamentado.
 
 Um relatório profissional deve permitir que outra pessoa compreenda o que foi analisado, quais evidências foram encontradas e quais ações são recomendadas.
+![Relatório técnico de auditoria](/images/articles/relatorio-tecnico-auditoria-seguranca.png)
+***Figura 5:** Representação de um relatório profissional com identificação da auditoria, achados, evidências, severidade, recomendações e conclusão.*
 
 Uma estrutura recomendada inclui:
 

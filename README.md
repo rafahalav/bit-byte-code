@@ -1,21 +1,23 @@
 # Bit Byte Code
 
-\<p align="center">
-&#x20; \<img src="static/images/banners/knowledge-iceberg-banner.png" alt="Bit Byte Code — Technology, AI & Engineering" width="100%">
-\</p>
+<p align="center">
+  <img src="static/images/banners/bit-byte-code-banner.png" alt="Bit Byte Code — Technology, AI & Engineering" width="100%">
+</p>
 
-\<p align="center">
-&#x20; \<strong>Technology, AI & Engineering — Practical Technical Knowledge\</strong>
-\</p>
+<p align="center">
+  <strong>BIT BYTE CODE</strong><br>
+  Technology, AI & Engineering<br>
+  <sub>Knowledge is built. Technology is applied.</sub>
+</p>
 
-\<p align="center">
-&#x20; Um hub de conhecimento tecnológico que conecta desenvolvimento de software, inteligência artificial, engenharia, infraestrutura e pesquisa aplicada.
-\</p>
+<p align="center">
+  Um hub de conhecimento tecnológico que conecta desenvolvimento de software, inteligência artificial, engenharia, infraestrutura e pesquisa aplicada.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/rafahalav](https://github.com/rafahalav)">GitHub\</a> ·
-&#x20; \<a href="[https://github.com/rafahalav/bit-byte-code](https://github.com/rafahalav/bit-byte-code)">Repository\</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/rafahalav">GitHub</a> ·
+  <a href="https://github.com/rafahalav/bit-byte-code">Repository</a>
+</p>
 
 ---
 
@@ -307,4 +309,11 @@ O Bit Byte Code representa a convergência dessas experiências em uma plataform
 
 ---
 
-\<p align="center">   \<strong>BIT BYTE CODE\</strong>\<br>   Technology, AI & Engineering\<br>   \<sub>Knowledge is built. Technology is applied.\</sub> \</p>
+<p align="center">
+  <strong>BIT BYTE CODE</strong><br>
+  <sub>Technology, AI & Engineering</sub><br>
+  <sub>EXPLORE · BUILD · APPLY · SHARE</sub>
+  <br><br>
+  <sub>BY RAFAEL HALAV</sub><br>
+  <sub>© 2026 Bit Byte Code. All rights reserved.</sub>
+</p>

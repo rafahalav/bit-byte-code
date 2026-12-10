@@ -35,6 +35,8 @@ Definir esse escopo antes de programar ajuda a evitar funcionalidades desnecess�
 ## 02. Organização da estrutura do projeto
 
 Um projeto profissional deve ter uma estrutura que facilite a localização dos arquivos e a separação das responsabilidades.
+![Estrutura de um projeto Python profissional](/images/articles/estrutura-projeto-python-profissional.png)
+***Figura 1:** Representação de uma estrutura de diretórios de um projeto Python profissional.*
 
 Para nossa aplicação, adotamos a organização `src`, bastante utilizada em projetos Python:
 
@@ -95,6 +97,8 @@ O projeto utiliza o `pytest` para executar os testes automatizados.
 ## 04. Separação entre lógica e interface
 
 Um dos princípios mais importantes na organização de aplicações é separar o que o programa faz de como o usuário interage com ele.
+![Separação entre lógica e Interface](/images/articles/separacao-logica-interface-python.png)
+***Figura 3:** Interface cli.py recebendo os argumentos, encaminhando o conteúdo para core.py e apresentando os resultados ao usuário.*
 
 No nosso projeto, essa divisão está representada por dois arquivos.
 
@@ -230,6 +234,8 @@ Essa abordagem melhora a experiência de utilização e torna o comportamento do
 ## 07. Testes automatizados com pytest
 
 Testar uma aplicação não significa apenas executá-la manualmente e observar se o resultado parece correto.
+![Tetstes automatizados com Python](/images/articles/testes-automatizados-pytest-python.png)
+***Figura 3:** Fluxo entre código principal, arquivo test_core.py, execução do pytest, validação das condições e resultado dos quatro testes aprovados.*
 
 Os testes automatizados permitem verificar comportamentos específicos e identificar regressões quando o código evolui.
 

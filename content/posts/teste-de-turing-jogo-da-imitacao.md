@@ -1,5 +1,5 @@
 +++
-title = "Teste de Turing: E o jogo da Imitacao"
+title = "Teste de Turing: E o jogo da Imitação"
 date = 2026-12-06
 draft = false
 cover = "images/articles/teste-de-turing-jogo-da-imitacao.png"
@@ -41,6 +41,8 @@ Para entender essas questões, precisamos voltar às origens da computação e a
 Muito antes de existir o conceito moderno de inteligência artificial, pesquisadores já procuravam maneiras de construir máquinas capazes de executar operações e manipular informações.
 
 Em 1837, o matemático britânico Charles Babbage apresentou o projeto da Máquina Analítica, um dispositivo mecânico programável que antecipava características fundamentais dos computadores modernos.
+![Máquina Analítica projetada por Charles Babbage](/images/articles/maquina-analitica.png)
+***Figura 1:** Máquina Analítica projetada por Charles Babbage.*
 
 A máquina nunca foi concluída durante sua vida, mas seu projeto previa componentes destinados ao processamento, armazenamento e execução de instruções.
 
@@ -49,6 +51,8 @@ Nesse contexto, uma figura merece destaque: Ada Lovelace.
 Em 1843, ao traduzir e comentar um trabalho sobre a Máquina Analítica, Ada desenvolveu um conjunto de instruções para calcular números de Bernoulli. Seu trabalho é frequentemente reconhecido como um dos primeiros exemplos publicados de um algoritmo destinado à execução por uma máquina programável.
 
 Ada também percebeu algo extraordinário: se uma máquina pudesse manipular símbolos de acordo com regras, suas aplicações poderiam ir além dos cálculos matemáticos.
+![Ada Lovelace, pioneira na programação](/images/articles/ada-lovelace-primeiro-algoritmo.png)
+***Figura 2:** Ada Lovelace, pioneira na programação.*
 
 Essa percepção antecipava uma questão que se tornaria central na computação: uma máquina poderia processar informações de maneira suficientemente sofisticada para realizar atividades que associamos ao pensamento?
 
@@ -61,10 +65,14 @@ O desafio seguinte seria transformar essas ideias em fundamentos matemáticos e 
 Alan Mathison Turing nasceu em Londres, em 23 de junho de 1912. Matemático brilhante, tornou-se uma das figuras mais importantes da história da ciência da computação.
 
 Em 1936, publicou o trabalho *On Computable Numbers, with an Application to the Entscheidungsproblem*, no qual apresentou um modelo teórico de computação conhecido posteriormente como Máquina de Turing.
+![Retrato histórico de Alan Turing](/images/articles/alan-turing-retrato-historico.png)
+***Figura 3:** Imagem histórica de Alan Turing.*
 
 Não se tratava de um computador físico, mas de uma abstração matemática capaz de representar um processo de execução de instruções.
 
 O modelo demonstrava que operações complexas poderiam ser descritas por regras elementares, executadas passo a passo.
+![Modeloconceitual abstrato](/images/articles/maquina-de-turing-modelo-computacional.png)
+***Fiura 4:** Modelo conceitual, abstrato da Máquina de Turing.*
 
 A importância dessa ideia é enorme: ela ajudou a estabelecer os fundamentos teóricos da computação moderna.
 
@@ -117,6 +125,8 @@ Por isso, propôs substituir a pergunta original por um experimento baseado no c
 O experimento recebeu o nome de Jogo da Imitação.
 
 Na versão original descrita por Turing, participavam três pessoas: um homem, uma mulher e um interrogador. O interrogador deveria descobrir, por meio de perguntas e respostas escritas, qual participante era homem e qual era mulher.
+![Diagrama do experimento](/images/articles/jogo-da-imitacao-teste-de-turing.png)
+***Figura 5:** infográfico conceitual, explicando experimento.*
 
 A proposta discutia a possibilidade de substituir um dos participantes por uma máquina.
 
@@ -170,6 +180,8 @@ Mesmo assim, a inteligência artificial havia conquistado um espaço próprio na
 Na década de 1960, a pesquisa em inteligência artificial começou a produzir experimentos que demonstravam como computadores poderiam interagir com pessoas por meio da linguagem natural.
 
 Um dos exemplos mais conhecidos foi ELIZA, desenvolvido por Joseph Weizenbaum no MIT e apresentado em 1966.
+![ELIZA, simulador de conversa](/images/articles/eliza-primeiro-programa-conversacional.png)
+***Figura 6:** ELIZA, primeiro modelo de conversação.*
 
 ELIZA simulava uma conversa utilizando padrões de texto, identificação de palavras-chave e regras de substituição.
 
@@ -228,6 +240,8 @@ A técnica se tornaria fundamental para o desenvolvimento posterior do aprendiza
 ## Capítulo 8 — 1997 a 2011: Deep Blue, aprendizado de máquina e Watson
 
 Em 1997, o supercomputador Deep Blue, desenvolvido pela IBM, derrotou o então campeão mundial de xadrez Garry Kasparov em um confronto de seis partidas.
+![Super computador Deep Blue](/images/articles/deep-blue-watson-alphago-marcos-ia.png)
+***Figura 7:** Supercomputador Deep Blue, Watson e Alphago.*
 
 O acontecimento representou um marco histórico.
 
@@ -287,6 +301,8 @@ A inteligência artificial estava entrando em uma nova fase.
 Em 2017, pesquisadores do Google publicaram o artigo científico *Attention Is All You Need*.
 
 O trabalho apresentou uma arquitetura de redes neurais chamada Transformer.
+![Arquitetura Transformer](/images/articles/transformer-arquitetura-mecanismo-atencao.png)
+***Figura 8** Arquitetura Transformer e Mecanismo de Atenção.*
 
 A inovação estava no mecanismo de atenção, que permitia ao modelo avaliar diferentes partes de uma sequência de informações e identificar relações relevantes entre elas.
 
@@ -410,6 +426,8 @@ Uma das principais direções de desenvolvimento envolve modelos capazes de dedi
 Esses sistemas são frequentemente associados ao conceito de modelos de raciocínio.
 
 Outra evolução importante é o desenvolvimento de agentes de inteligência artificial.
+![A evolução da ia generativa](/images/articles/ia-generativa-modelos-multimodais-agentes.png)
+***Figura 9:** infográfico apresenta a evolução da ia generativa e modelos de agentes autônomos.*
 
 Um agente pode receber um objetivo, organizar etapas, utilizar ferramentas, consultar informações e executar determinadas ações dentro de um ambiente autorizado.
 

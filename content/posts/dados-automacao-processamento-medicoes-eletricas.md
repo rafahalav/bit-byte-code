@@ -82,6 +82,8 @@ Cada etapa possui uma responsabilidade específica.
 
 Essa divisão facilita a compreensão do processo e permite evoluir cada etapa sem precisar reconstruir toda a aplicação.
 
+Na versão 0.5, as medições são realizadas em campo com instrumentos físicos e os valores são inseridos manualmente no terminal. A partir dessa entrada, o programa automatiza a organização, o processamento estatístico e a geração do relatório.
+
 ## 3. Estruturando os dados com a linguagem C
 
 Antes de processar informações, precisamos definir como elas serão representadas na memória.
@@ -125,37 +127,40 @@ O Electric Reports realiza análise estatística automática, incluindo:
 - Valor mínimo.
 - Variação total.
 
-Considere um conjunto ilustrativo de medições de tensão:
+Observe os resultados de uma análise executada pelo Electric Reports:
 
 ```text
-219 V
-225 V
-232 V
-218 V
-224 V
+[ ANALYSIS ]
+┌── ANALYSIS ─────────────────────────────────────────────────┐
+│  Average Voltage             222.00           V             │
+│  Maximum Voltage             224.00           V             │
+│  Minimum Voltage             219.00           V             │
+│  Variation                     5.00           V             │
+└─────────────────────────────────────────────────────────────┘
 ```
+![Análise estatística de tensão e corrente no Electric Reports](/images/articles/electric-reports-analise-tensao-corrente.png)
+
+*Figura 1 — Resultados estatísticos de tensão e corrente processados pelo Electric Reports.*
+
+![Análise de resistência, potência e energia no Electric Reports](/images/articles/electric-reports-analise-resistencia-potencia-energia.png)
+
+*Figura 2 — Processamento estatístico das grandezas de resistência, potência e energia.*
 
 A média aritmética é calculada pela soma dos valores dividida pela quantidade de medições:
 
 \[
-\bar{x} = \frac{\sum_{i=1}^{n}x_i}{n}
-\]
-
-Para o exemplo:
-
-\[
-\bar{x} = \frac{219+225+232+218+224}{5}
+\bar{x} = \frac{224+223+219}{3}
 \]
 
 \[
-\bar{x} = 223{,}6\ V
+\bar{x} = 222\ V
 \]
 
 Também podemos identificar:
 
-- Máximo: 232 V.
-- Mínimo: 218 V.
-- Variação: 14 V.
+- Máximo: 224 V.
+- Mínimo: 219 V.
+- Variação: 5 V.
 
 A variação total é obtida pela diferença entre o maior e o menor valor:
 
@@ -172,6 +177,10 @@ Esses indicadores não substituem uma análise de engenharia completa, mas ajuda
 O processamento só entrega seu valor completo quando os resultados podem ser consultados e utilizados.
 
 No Electric Reports, a saída é apresentada diretamente no terminal, com tabelas ASCII, identificação do relatório e organização das informações.
+
+![Registro de medições no Electric Reports](/images/articles/electric-reports-registro-medicoes.png)
+
+*Figura 3 — Registro das medições e identificação do relatório técnico EL-2026-0001.*
 
 Um relatório pode conter:
 
@@ -190,9 +199,39 @@ O projeto utiliza identificadores no formato:
 EL-YYYY-NNNN
 ```
 
-Esse identificador ajuda a distinguir os relatórios gerados.
+![Análise de frequência e conclusão do processamento no Electric Reports](/images/articles/electric-reports-analise-frequencia-concluida.png)
 
-A apresentação estruturada também permite copiar o resultado, salvá-lo em um arquivo `.txt` ou utilizá-lo como parte da documentação técnica.
+*Figura 4 — Análise de frequência e indicação de processamento concluído.*
+
+### Exemplo de relatório consolidado
+
+Para demonstrar o resultado do processamento, podemos observar uma execução completa do Electric Reports, identificada pelo relatório **EL-2026-0001**.
+
+A aplicação recebeu medições de uma rede trifásica configurada com tensão nominal de 220 V e frequência nominal de 60 Hz.
+
+A partir dos valores informados, o sistema processou seis grupos de grandezas elétricas:
+
+| Parâmetro | Média | Máximo | Mínimo | Variação |
+|---|---:|---:|---:|---:|
+| Tensão (V) | 222,00 | 224,00 | 219,00 | 5,00 |
+| Corrente (A) | 34,00 | 35,00 | 33,00 | 2,00 |
+| Resistência (Ω) | 14,00 | 15,00 | 13,00 | 2,00 |
+| Potência (W) | 1.346,67 | 1.400,00 | 1.290,00 | 110,00 |
+| Energia (Wh) | 1.816,67 | 1.900,00 | 1.750,00 | 150,00 |
+| Frequência (Hz) | 59,00 | 60,00 | 58,00 | 2,00 |
+
+Os resultados são organizados automaticamente pelo programa, permitindo consultar os indicadores estatísticos de diferentes parâmetros em uma única execução.
+
+Ao final do processamento, o sistema apresenta os seguintes estados:
+
+- **Measurement state:** RECORDED
+- **Analysis state:** COMPLETED
+
+Esse resultado demonstra a integração entre entrada de dados, organização das medições, processamento estatístico e geração de informações estruturadas.
+
+É importante observar que os indicadores apresentados representam os resultados matemáticos das medições registradas. Uma avaliação sobre conformidade elétrica ou condições de funcionamento exige critérios técnicos adicionais, limites de referência e análise do contexto da instalação.
+
+A apresentação estruturada permite consultar e copiar os resultados, facilitando sua incorporação à documentação técnica.
 
 O objetivo da automação não é apenas realizar cálculos mais rapidamente. É também estabelecer um padrão para a apresentação das informações.
 
@@ -244,6 +283,10 @@ No Electric Reports, o projeto pode ser iniciado pelo script:
 ```bash
 ./scripts/start.sh
 ```
+
+![Inicialização e configuração do Electric Reports](/images/articles/electric-reports-inicializacao-configuracao.png)
+
+*Figura 5 — Inicialização do Electric Reports e seleção dos parâmetros nominais da rede.*
 
 Também é possível executar diretamente o binário, quando já compilado:
 
@@ -301,7 +344,7 @@ O resultado é uma ferramenta que transforma dados coletados em campo em informa
 
 O código-fonte está disponível no GitHub:
 
-**Electric Reports:** https://github.com/rafahalav/electric-reports
+**Electric Reports:** [github.com/rafahalav/electric-reports](https://github.com/rafahalav/electric-reports)
 
 ## Conclusão
 

@@ -18,3 +18,12 @@
 # Arquivos temporários
 *~
 .DS_Store
+
+# Backups locais adicionais
+*.bak-*
+*.bak_*
+*.backup-*
+**/Backup/
+
+# Saída gerada dentro de content
+/content/posts/public/

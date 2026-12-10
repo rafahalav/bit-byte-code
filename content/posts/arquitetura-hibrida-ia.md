@@ -30,7 +30,8 @@ Neste artigo, vamos compreender essa arquitetura, analisar suas vantagens e limi
 ## 1. O que é uma arquitetura híbrida de IA?
 
 Uma arquitetura híbrida combina diferentes ambientes de processamento dentro de uma mesma aplicação.
-
+![Arquitetura híbrida de IA](/images/articles/arquitetura-hibrida-inteligencia-artificial.png)
+***Figura 1:** Visão geral da integração entre processamento local, modelos locais, APIs externas e orquestrador Python.*
 No contexto da inteligência artificial, isso significa que nem todas as operações precisam ser executadas pelo mesmo modelo ou serviço.
 
 Imagine uma aplicação que recebe um documento, extrai seu conteúdo, identifica informações relevantes e solicita a um modelo de linguagem que produza uma análise.
@@ -56,6 +57,8 @@ Essa separação reduz dependências e permite controlar melhor os recursos util
 ## 2. Os componentes da arquitetura
 
 Uma aplicação híbrida pode ser organizada em quatro camadas principais.
+![As quatro camadas da arquitetura](/images/articles/camadas-arquitetura-hibrida-ia.png)
+***Figura 2:** Representação das quatro camadas: local, modelos locais, APIs externas e orquestração.*
 
 ### 2.1. Camada local
 
@@ -185,6 +188,8 @@ Um dos erros comuns ao desenvolver aplicações que utilizam IA é misturar a l�
 Isso cria dependência tecnológica.
 
 Se a aplicação utiliza diretamente os métodos de uma API em vários módulos, substituir o provedor pode exigir alterações em diferentes partes do código.
+![Roteamento inteligente de solicitações](/images/articles/roteamento-inteligente-modelos-ia.png)
+***Figura 3:** Fluxo decisório mostrando classificação dos dados, disponibilidade da internet, seleção do provedor e alternativa local.*
 
 Uma alternativa é criar uma interface comum para os provedores.
 
@@ -277,6 +282,8 @@ Uma aplicação pode ter processamento local e ainda assim transmitir informaç�
 Por exemplo, um documento pode ser armazenado localmente, mas seu conteúdo completo pode ser enviado para uma API durante uma solicitação.
 
 Nesse caso, o fato de o arquivo original permanecer no computador não significa que seus dados estejam sendo processados exclusivamente de maneira local.
+![Privacidade e segurança de Dados](/images/articles/privacidade-seguranca-dados-ia-hibrida.png)
+***Figura 4:** Comparação visual entre dados processados localmente e informações transmitidas a serviços externos, destacando os limites de confiança.*
 
 Algumas medidas importantes são:
 

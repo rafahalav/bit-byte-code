@@ -35,6 +35,8 @@ O século XIX foi marcado por transformações profundas na ciência e na engenh
 A Revolução Industrial ampliou a necessidade de energia para fábricas, sistemas de transporte, iluminação e equipamentos. Ao mesmo tempo, os avanços no estudo da eletricidade e do magnetismo abriram caminho para novas aplicações.
 
 Alguns nomes foram fundamentais nesse processo.
+![Faraday, Maxwell e Hertz](/images/articles/fundamentos-eletromagnetismo-seculo-xix.png)
+***Figura 1:** Faraday, Maxwel e Hertz, tiveram um papel fundamental para o avanço dos estudos de eletricidade e magnetismo.*
 
 **Michael Faraday** demonstrou a relação entre magnetismo e eletricidade por meio da indução eletromagnética. Seus experimentos contribuíram para o desenvolvimento dos geradores e transformadores elétricos.
 
@@ -57,6 +59,8 @@ Foi nesse contexto que surgiu uma das disputas tecnológicas mais importantes da
 A chamada Batalha das Correntes foi uma disputa tecnológica, industrial e comercial que marcou o desenvolvimento dos primeiros sistemas de distribuição de energia elétrica.
 
 De um lado estava o modelo de corrente contínua, associado a Thomas Edison. Do outro, o sistema de corrente alternada, promovido por Nikola Tesla e George Westinghouse, entre outros engenheiros e industriais.
+![A Batalha das Correntes](/images/articles/batalha-das-correntes-ca-e-cc.png)
+***Figura 2:** Ilustração de uma matéria de jornal da época.*
 
 Embora frequentemente apresentada como um confronto entre dois inventores, a disputa envolveu empresas, pesquisadores, investidores, patentes e diferentes estratégias de distribuição de energia.
 
@@ -147,6 +151,8 @@ E é nesse ambiente de experimentação com eletricidade que encontramos outra d
 ## 3. Nikola Tesla e suas contribuições
 
 Nikola Tesla nasceu em 1856, no território que atualmente pertence à Croácia, e desenvolveu grande parte de sua carreira nos Estados Unidos.
+![Nikola Tesla](/images/articles/nikola-tesla-retrato-laboratorio.png)
+***Figura 3:** Fotografia ilustrativa de Nikola Tesla em seu laboratório.*
 
 Seu trabalho abrangeu diferentes áreas da engenharia elétrica, incluindo motores de indução, sistemas polifásicos, transformadores, correntes de alta frequência e experimentos com transmissão sem fio.
 
@@ -169,6 +175,8 @@ Entretanto, é importante diferenciar suas experiências e propostas dos sistema
 ### 4.1 O que é uma Bobina de Tesla?
 
 A Bobina de Tesla é um transformador ressonante capaz de produzir tensões muito elevadas utilizando circuitos elétricos oscilantes.
+![Diagrama da Bobina de Tesla](/images/articles/bobina-de-tesla-funcionamento-componentes.png)
+***Figura 4:** Diagrama técnico da Bobina de Tesla.*
 
 Diferentemente de um transformador convencional, ela trabalha com frequências relativamente altas e utiliza o princípio da ressonância entre circuitos.
 
@@ -246,6 +254,8 @@ Quando uma corrente elétrica percorre um condutor, ela produz um campo magnéti
 Quando esse campo magnético varia, pode induzir uma tensão elétrica em outro circuito.
 
 Esse fenômeno é conhecido como indução eletromagnética.
+![Campos eletromagneticos](/images/articles/propagacao-ondas-eletromagneticas.png)
+***Figura 5:** Infográfico representando o comportamento dos campos el´trico e magnético.*
 
 A teoria eletromagnética de Maxwell ampliou essa compreensão ao demonstrar que campos elétricos e magnéticos variáveis podem se propagar pelo espaço na forma de ondas eletromagnéticas.
 
@@ -262,6 +272,8 @@ A luz visível, as ondas de rádio, as micro-ondas e os raios X pertencem ao mes
 A história das telecomunicações sem fio não começou com um único inventor ou dispositivo.
 
 Ela foi construída por diferentes pesquisadores que contribuíram para a compreensão, geração, detecção e utilização prática das ondas eletromagnéticas.
+![Evolução da Comunicação](/images/articles/experimentos-radio-radiotelegrafia-marconi.png)
+***Figura 6:** Representa a evolução da comunicação, da experimentação à radiotelegrafia.*
 
 ### 6.1 Maxwell: a previsão teórica
 
@@ -316,6 +328,8 @@ Uma comunicação sem fio exige, de maneira simplificada, três elementos fundam
 O transmissor gera um sinal eletromagnético e o aplica a uma antena.
 
 A antena converte sinais elétricos em ondas eletromagnéticas que se propagam pelo espaço.
+![Sistema de comunicação sem fio](/images/articles/sistema-comunicacao-sem-fio-telecomunicacoes.png)
+***Figura 7:** Diagrama de sistema de comunicação sem fio.*
 
 No destino, outra antena recebe parte dessa energia e produz um sinal elétrico que pode ser processado pelo receptor.
 

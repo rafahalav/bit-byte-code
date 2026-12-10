@@ -21,6 +21,8 @@ O objetivo não é defender uma distribuição específica, mas compreender como
 ## 1. Linux como plataforma de desenvolvimento
 
 Linux é utilizado em diferentes contextos de infraestrutura, servidores, dispositivos embarcados e estações de trabalho. No desenvolvimento de software, sua flexibilidade permite configurar o ambiente de acordo com as necessidades de cada projeto.
+![Home Linux ](/images/articles/home-linux-ambiente-desenvolvimento.png)
+***Figura 1:** Representação de Linux em desktop, como ambiente de desenvolvimento.*
 
 Uma distribuição Linux normalmente reúne:
 
@@ -67,6 +69,8 @@ A familiaridade com o terminal também facilita a leitura de mensagens de erro, 
 ## 2. Python e o gerenciamento de dependências
 
 Python é uma das linguagens mais utilizadas em automação, desenvolvimento de aplicações, análise de dados e integração com serviços externos.
+![Diagrama técnico em Python](/images/articles/python-ambientes-virtuais.png)
+***Figura 2:** Representação de um projeto Python isolado.*
 
 No Linux, a instalação e a execução do interpretador podem ser verificadas com:
 
@@ -132,6 +136,8 @@ O ambiente virtual não elimina todos os problemas de compatibilidade, mas ofere
 Um projeto de software não é formado apenas por seus arquivos atuais. Seu histórico também importa.
 
 O Git é um sistema distribuído de controle de versão que permite registrar alterações, comparar versões, recuperar estados anteriores e organizar o desenvolvimento.
+![Fluxo no github](/images/articles/git-github-fluxo-desenvolvimento.png)
+***Figura 3:** Fluxo visual de alterações,staging,commit, histórico e repositório remoto.*
 
 O GitHub, por sua vez, oferece uma plataforma para hospedar repositórios Git, compartilhar código e colaborar com outros desenvolvedores.
 
@@ -199,6 +205,8 @@ Isso não significa que toda ferramenta open source seja automaticamente gratuit
 ## 5. Estudo de caso: construindo o Bit Byte Code com Linux e Hugo
 
 O Bit Byte Code é um exemplo prático de como diferentes ferramentas podem ser integradas em um fluxo de desenvolvimento.
+![Estrutura de diretórios do projeto](/images/articles/arquitetura-projeto-bit-byte-code.png)
+***Figura 4:** Arquitetura simplificada do projeto BIT BYTE CODE.*
 
 O projeto utiliza Hugo para gerar as páginas do site, HTML para estruturar os componentes e CSS para definir sua identidade visual. O Git mantém o histórico das alterações.
 
@@ -208,18 +216,29 @@ Uma estrutura simplificada do projeto é:
 bit-byte-code/
 ├── archetypes/
 ├── assets/
+│   ├── brand/
 │   ├── css/
-│   │   └── main.css
-│   └── images/
+│   ├── images/
+│   └── js/
 ├── content/
-│   └── posts/
+│   ├── categories/
+│   ├── posts/
+│   ├── busca.md
+│   └── sobre.md
 ├── layouts/
+│   ├── _default/
+│   ├── about/
+│   ├── partials/
+│   ├── search/
 │   ├── index.html
-│   └── partials/
+│   └── index.search.json
 ├── scripts/
 ├── static/
 │   └── images/
-└── hugo.toml
+├── .gitignore
+├── hugo.toml
+├── LICENSE
+└── README.md
 ```
 
 Cada diretório possui uma função:
@@ -238,12 +257,13 @@ O diretório `assets/` reúne recursos que podem passar pelo sistema de processa
 
 Já os arquivos de `static/` são copiados para a saída do site sem passar pelo mesmo pipeline de processamento. Por isso, a escolha do diretório depende da maneira como cada recurso será utilizado.
 
-
 Essa organização separa conteúdo, apresentação, recursos e configurações, facilitando a manutenção.
 
 ### 5.1. Desenvolvimento e personalização
 
 Uma das vantagens de trabalhar com Hugo é poder visualizar alterações localmente antes de publicar o site.
+![Terminal executando HUGO](/images/articles/desenvolvimento-validacao-hugo.png)
+***Figura 5:** Terminal executando Hugo e navegador exibindo o site local.*
 
 O servidor de desenvolvimento pode ser iniciado com:
 

@@ -20,7 +20,9 @@ O episódio aconteceu durante a Exposição Universal do Centenário, um evento 
 
 ## 1. A Exposição Universal da Filadélfia de 1876
 
-<escape>A Centennial Exhibition</escape>, também conhecida como Exposição Universal do Centenário, foi organizada na cidade da Filadélfia, na Pensilvânia, para celebrar os cem anos da independência dos Estados Unidos.
+A Centennial Exhibition, também conhecida como Exposição Universal do Centenário, foi organizada na cidade da Filadélfia, na Pensilvânia, para celebrar os cem anos da independência dos Estados Unidos.
+![Centennial Exhibition, 1876](/images/articles/exposicao-universal-filadelfia-1876.png)
+***Figura 1:** imagem histórica da Centennial Exhibition, a Exposição Universal da Filadélfia em 1876.*
 
 Inaugurada em 10 de maio de 1876, a exposição reuniu representantes de diversos países, além de inventores, fabricantes, cientistas e visitantes interessados nas transformações da sociedade industrial.
 
@@ -41,6 +43,8 @@ A exposição era, portanto, muito mais do que uma feira comercial. Representava
 ## 2. Dom Pedro II e seu interesse pela ciência
 
 Dom Pedro II tinha um interesse reconhecido por assuntos científicos e tecnológicos.
+![Fotografia histórica de Dom Pedro II](/images/articles/dom-pedro-ii-retrato-historico.png)
+***Figura 2:** Fotografia histórica de Dom Pedro II.*
 
 Durante seu governo, acompanhou novidades relacionadas à fotografia, à astronomia, às comunicações e a outras áreas do conhecimento.
 
@@ -54,7 +58,9 @@ Conhecer essas transformações era uma oportunidade de observar de perto as pos
 
 ## 3. Alexander Graham Bell: o jovem inventor
 
-<escape>Alexander Graham Bell</escape> nasceu na Escócia, em 1847, e desenvolveu grande parte de sua trajetória profissional na área da comunicação humana.
+Alexander Graham Bell nasceu na Escócia, em 1847, e desenvolveu grande parte de sua trajetória profissional na área da comunicação humana.
+![Retrato histórico de Alexander Graham Bell](/images/articles/alexander-graham-bell-retrato-1876.png)
+***Figura 3:** Fotografia histórica de Alexander Graham Bell.*
 
 Seu trabalho estava relacionado à fala, à audição e à educação de pessoas surdas.
 
@@ -80,7 +86,7 @@ Esse experimento tornou-se um marco na história do telefone.
 
 ## 4. O encontro na Exposição da Filadélfia
 
-<escape>Dom Pedro II já havia conhecido Alexander Graham Bell em Boston, antes do encontro na exposição.</escape>
+Dom Pedro II já havia conhecido Alexander Graham Bell em Boston, antes do encontro na exposição.
 
 Em junho de 1876, o imperador visitou o trabalho desenvolvido por Bell e demonstrou interesse por suas atividades relacionadas à educação de pessoas surdas.
 
@@ -102,7 +108,9 @@ A demonstração do telefone acabou recebendo atenção que talvez não tivesse 
 
 ## 5. Como funcionava o telefone apresentado por Bell?
 
-O telefone de 1876 era bastante diferente dos aparelhos que conhecemos atualmente.
+> O telefone de 1876 era bastante diferente dos aparelhos que conhecemos atualmente.
+![Aparelho experimental](/images/articles/telefone-experimental-bell-1876.png)
+***Figura 4:** Aparelho experimental, associado a Bell.*
 
 Seu funcionamento dependia da conversão das vibrações sonoras em variações de sinais elétricos, que podiam ser transmitidos por um circuito.
 
@@ -122,7 +130,9 @@ Mesmo assim, demonstrava algo extraordinário para a época: a possibilidade de 
 
 ## 6. O impacto da demonstração
 
-A apresentação na Filadélfia ajudou a chamar a atenção de pessoas influentes para o potencial do telefone.
+> A apresentação na Filadélfia ajudou a chamar a atenção de pessoas influentes para o potencial do telefone.
+![Bell apresentando o telefone diante de avaliadores](/images/articles/demonstracao-telefone-filadelfia-1876.png)
+***Figura 5:** Bell apresentando o telefone diante de visitantes e avaliadores, com Dom Pedro II e William Thomson entre os presentes.*
 
 O interesse demonstrado por Dom Pedro II e por William Thomson contribuiu para que a invenção recebesse maior visibilidade.
 
@@ -139,6 +149,8 @@ Em poucos anos, o desenvolvimento de redes telefônicas começaria a transformar
 A história do telefone não terminou com a demonstração de Bell.
 
 Ao longo das décadas seguintes, diferentes pesquisadores e engenheiros contribuíram para aperfeiçoar os aparelhos, os sistemas de transmissão e as redes de comunicação.
+![A evolução dos telefones](/images/articles/evolucao-telefone-telecomunicacoes.png)
+***Figura 6:** Uma linha evolutiva visual: telefone experimental do século XIX à aparlhos digitais do século XXI.*
 
 A evolução tecnológica passou por diversas etapas:
 

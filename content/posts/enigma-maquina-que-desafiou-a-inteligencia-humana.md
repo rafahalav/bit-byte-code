@@ -55,6 +55,8 @@ Foi nesse contexto que surgiram as máquinas criptográficas eletromecânicas.
 A ideia era substituir operações manuais por mecanismos capazes de realizar transformações complexas de maneira automática.
 
 ## 2. Arthur Scherbius e a criação da Enigma
+![Máquina Enigma e seus componentes](/images/articles/arthur-scherbius-criador-enigma.png)
+***Figura 1:** Arthur Scherbius, criador da máquina Enigma.*
 
 A história da Enigma está diretamente relacionada ao engenheiro alemão Arthur Scherbius.
 
@@ -75,6 +77,8 @@ A principal transformação ocorreu quando a Alemanha passou a utilizar versões
 A máquina deixava de ser apenas um equipamento comercial de cifragem e passava a integrar uma infraestrutura estratégica de comunicação.
 
 ## 3. Como funcionava a máquina Enigma
+![Máquina Enigma, imagem e diagrama de componentes](/images/articles/enigma-maquina-e-componentes.png)
+***Figura 2:** Máquina Enigma e diagrama de componentes.*
 
 Para compreender a importância da Enigma, precisamos conhecer seus componentes.
 
@@ -155,6 +159,8 @@ Além disso, as diferentes forças militares utilizavam procedimentos e variante
 Um dos capítulos mais importantes da história da Enigma aconteceu antes mesmo do início da Segunda Guerra Mundial.
 
 Na década de 1930, o Escritório de Cifras polonês começou a investigar as comunicações alemãs.
+![Matemáticos Poloneses-decifradores da Enigma](/images/articles/matematicos-poloneses-quebra-enigma.png)
+***Figura 3:** Matemáticos Poloneses, esponsáveis pela decifragem da Máquina Enigma.*
 
 Entre os principais nomes estavam três matemáticos:
 
@@ -185,6 +191,8 @@ Essa transferência de conhecimento foi decisiva para os trabalhos posteriores r
 Com o início da Segunda Guerra Mundial, a necessidade de compreender as comunicações alemãs tornou-se ainda mais urgente.
 
 No Reino Unido, uma equipe de especialistas foi reunida em Bletchley Park, uma propriedade localizada em Buckinghamshire.
+![Bletchley Park e o trabalho de decifração](/images/articles/bletchley-park-centro-decifracao.png)
+***Figura 4:** Bletchley Park, local em que reúnia equipes de trabalhos, responsáveis pelo processo de decifragem da Enigma.*
 
 O local tornou-se um dos centros mais importantes de criptoanálise da história.
 
@@ -217,6 +225,8 @@ Esse conceito ficou conhecido como máquina de Turing.
 Durante a guerra, Turing aplicou sua capacidade matemática aos problemas de criptoanálise.
 
 Seu trabalho contribuiu para o desenvolvimento da Bombe britânica, uma máquina eletromecânica criada para auxiliar na identificação de configurações da Enigma.
+![Alan Turing e a Bombe](/images/articles/alan-turing-maquina-bombe.png)
+***Figura 5:** Alan Turing e a Máquina Bombe.*
 
 A Bombe não era uma Enigma capaz de decifrar mensagens automaticamente, nem um computador moderno de uso geral.
 
@@ -283,6 +293,8 @@ Sua função era testar hipóteses e identificar configurações compatíveis co
 **Colossus**
 
 Era uma máquina eletrônica digital desenvolvida no Reino Unido, sob liderança de Tommy Flowers, para auxiliar na análise das cifras produzidas pela máquina Lorenz.
+![COLOSSUS (Bletchley Park, c. 1944)](/images/articles/colossus-computador-eletronico.png)
+***Figura 6:** Colossus, o primeiro computador eletrônico digital e programável do mundo.*
 
 A Lorenz era outro sistema criptográfico alemão, diferente da Enigma.
 
@@ -450,6 +462,8 @@ Atualmente, a criptografia está presente em praticamente todos os ambientes dig
 Quando acessamos um site por HTTPS, realizamos uma transação bancária, utilizamos um aplicativo de mensagens ou armazenamos arquivos protegidos, estamos dependendo de mecanismos criptográficos.
 
 Esses sistemas utilizam algoritmos matemáticos e protocolos que foram desenvolvidos, analisados e aperfeiçoados ao longo de décadas.
+![Diagrama mostrando evolução conceitual da criptografia](/images/articles/criptografia-moderna-seguranca-digital.png)
+***Figura 7:** Diagrama demonstarando evolução conceitual da criptografia.*
 
 Alguns exemplos importantes:
 
