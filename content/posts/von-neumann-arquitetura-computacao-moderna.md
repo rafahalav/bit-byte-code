@@ -48,7 +48,7 @@ Neste artigo, vamos acompanhar essa trajetória desde as primeiras ideias de má
 
 ## Capítulo 1 — Antes dos computadores modernos: as primeiras ideias de máquinas programáveis
 ![Charles Babbage e a Máquina Analítica](/images/articles/babbage-maquina-analitica.png)
-***Figura 1:** Ilustração de Charles Babbage ao lado de sua Máquina Análitica.*
+***Figura 1:** Ilustração de Charles Babbage ao lado de sua Máquina Analítica.*
 
 A história dos computadores não começou com os circuitos eletrônicos.
 
@@ -75,6 +75,8 @@ A máquina nunca foi concluída integralmente durante a vida de Babbage, princip
 Entretanto, suas ideias representaram um avanço conceitual extraordinário.
 
 Outra personagem fundamental foi Ada Lovelace.
+![Ada Lovelace, matemática e pioneira da computação](/images/articles/ada-lovelace-primeiro-algoritmo.png)
+***Figura 2:** Ada Lovelace, matemática e pioneira da computação, é amplamente reconhecida por ter desenvolvido o primeiro algoritmo para a Máquina Analítica.*
 
 Ao estudar a Máquina Analítica, Lovelace descreveu procedimentos que poderiam ser executados pelo equipamento, incluindo um algoritmo destinado ao cálculo de números de Bernoulli.
 
@@ -117,7 +119,7 @@ Essas ideias seriam relevantes para pesquisadores envolvidos nos primeiros proje
 
 ## Capítulo 3 — A era das máquinas eletrônicas: ENIAC, Colossus e os limites da primeira geração
 ![Técnicos trabalhando em um computador eletrônico da primeira geração, em um laboratório histórico](/images/articles/eniac-primeira-geracao-computadores.png)
-***Figura 2:** Representação de técnicos traabalhando em computador eletrônico da primeira geração.*
+***Figura 3:** Representação de técnicos trabalhando em computador eletrônico da primeira geração.*
 
 Durante a Segunda Guerra Mundial, a necessidade de realizar cálculos complexos e analisar informações em alta velocidade impulsionou o desenvolvimento de máquinas especializadas.
 
@@ -217,7 +219,7 @@ O conceito de programa armazenado não surgiu de uma única pessoa. Eckert, em p
 
 ## Capítulo 6 — 1945: o First Draft e a divulgação de uma nova arquitetura
 ![John von Neumann e o First Draft of a Report on the EDVAC, de 1945](/images/articles/john-von-neumann-first-draft-1945.png)
-***Figura 3:** Von Neumann produz o primeiro "esboço" do que seria a organização de um computador eletrônico digital de uso geral.*
+***Figura 4:** Von Neumann produz o primeiro "esboço" do que seria a organização de um computador eletrônico digital de uso geral.*
 
 Em 30 de junho de 1945, John von Neumann produziu o documento conhecido como *First Draft of a Report on the EDVAC*.
 
@@ -283,7 +285,7 @@ Esse princípio ajudou a estabelecer a distinção entre hardware e software, to
 
 ## Capítulo 8 — Por dentro da arquitetura de von Neumann
 ![Arquitetura de John Von Neumann e a base dos computadores modernos](/images/articles/arquitetura-de-von-neumann.png)
-***Figura 4:** Arquitetura de Von Neumann - base da computação moderna.*
+***Figura 5:** Arquitetura de Von Neumann - base da computação moderna.*
 
 A arquitetura clássica associada a von Neumann pode ser compreendida por meio de cinco componentes fundamentais.
 
@@ -332,7 +334,7 @@ Teclados, leitores, monitores, impressoras e interfaces de comunicação são ex
 ### Diagrama conceitual da arquiteturas
 ![Diagrama conceitual da arquitetura de von Neumann com CPU, unidade de controle, ULA, memória e dispositivos de entrada e saída](/images/articles/von-neumann-arquitetura-diagrama.png)
 
-***Figura 5:** Organização conceitual da arquitetura de von Neumann. O processador busca instruções e dados na memória e utiliza dispositivos de entrada e saída para interagir com o ambiente externo.*
+***Figura 6:** Organização conceitual da arquitetura de von Neumann. O processador busca instruções e dados na memória e utiliza dispositivos de entrada e saída para interagir com o ambiente externo.*
 
 O diagrama representa a organização lógica do computador. Implementações reais podem apresentar diferenças na estrutura interna, na organização dos barramentos e na hierarquia de memória.
 
@@ -340,7 +342,7 @@ O aspecto fundamental é a integração entre processamento, controle, armazenam
 
 ## Capítulo 9 — 1948: Manchester Baby e a demonstração do programa armazenado
 ![Representação do simulador Manchester Baby, em Laboratório de pesquisa](/images/articles/ilustracao-da-manchester-baby.png)
-***Figura 6:** Representação do Simulador Manchester Baby, em laboratório de pesquisa.*
+***Figura 7:** Representação do Simulador Manchester Baby, em laboratório de pesquisa.*
 
 A teoria precisava ser demonstrada por uma máquina real.
 
@@ -514,7 +516,7 @@ A arquitetura de von Neumann continua importante, mas não representa a única p
 
 ## Capítulo 14 — Da arquitetura clássica aos computadores atuais
 ![Estação de trabalho com computadores modernos, ano 2026](/images/articles/estacao-de-trabalho-computadores-modernos.png)
-***Figura 7:** Ilustração de uma estação de trabalho, em 2026.*
+***Figura 8:** Ilustração de uma estação de trabalho, em 2026.*
 
 A arquitetura associada a von Neumann permanece presente em grande parte dos computadores modernos.
 
