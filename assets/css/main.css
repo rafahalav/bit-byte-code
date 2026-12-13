@@ -2234,3 +2234,32 @@ button {
 }
 
 /* END ARTICLE COVERS */
+
+/* DOATIVA — BIT BYTE CODE */
+.doativa-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 14px;
+  padding: 11px 17px;
+  border: 1px solid rgba(54, 197, 240, .45);
+  border-radius: 8px;
+  background: #2589FF;
+  color: #FFFFFF;
+  font-size: .82rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .2s ease, border-color .2s ease;
+}
+
+.doativa-button:hover {
+  background: #1674E8;
+  border-color: #36C5F0;
+  color: #FFFFFF;
+}
+
+.doativa-button:focus-visible {
+  outline: 2px solid #36C5F0;
+  outline-offset: 4px;
+}
+/* END DOATIVA */
