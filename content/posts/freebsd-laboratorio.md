@@ -291,7 +291,8 @@ Para fechar a arquitetura, instalei o **nginx dentro da jail** e servi
 uma página com a identidade do laboratório. O `pkg` da jail é
 independente do da VM: bootstrapping próprio, repositórios próprios,
 pacotes próprios. O acesso é pelo Falkon da própria VM, em
-`127.0.0.1` — a VM está em NAT, então ninguém de fora alcança.
+`127.0.0.1` — sem redirecionamento da porta 80, o nginx só responde
+dentro da própria VM.
 
 A primeira página era uma linha só. Sem conteúdo, sem identidade.
 Substituí por uma página completa do BSD_HUB, nas cores do tema
