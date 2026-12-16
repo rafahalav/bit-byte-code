@@ -351,5 +351,3 @@ A ARPANET foi um dos pontos de partida dessa transformação: o momento em que a
 - **Computer History Museum — 40th Anniversary of First ARPANET Transmission:** https://computerhistory.org/press-releases/museum-celebrates-arpanet-anniversary/
 - **RFC 801 — NCP/TCP Transition Plan:** https://www.rfc-editor.org/rfc/rfc801.html
 - **RFC 8700 — Fifty Years of RFCs:** https://www.rfc-editor.org/rfc/rfc8700.html
-
-*Bit Byte Code — Tecnologia, computação e inteligência artificial.*

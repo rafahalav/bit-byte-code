@@ -474,5 +474,3 @@ A próxima vez que utilizarmos um smartphone, ligarmos um computador ou acessarm
 - **Smithsonian National Museum of American History** — registro histórico do Intel 4004.
 
 ---
-
-*Bit Byte Code — Tecnologia, computação e inteligência artificial.*

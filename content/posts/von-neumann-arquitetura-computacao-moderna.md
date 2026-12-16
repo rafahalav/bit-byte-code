@@ -623,5 +623,3 @@ A partir dessa ideia, a computação deixou de ser limitada a equipamentos espec
    https://markpriestley.net/pdfs/ReconsideringTheStoredProgramConcept.pdf
 
 ---
-
-*Bit Byte Code — Tecnologia, computação e inteligência artificial.*
