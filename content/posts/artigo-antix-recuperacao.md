@@ -258,5 +258,3 @@ E o PC antigo, que muitos dariam como descartado, segue em serviço: limpo,
 com memória, antiX recuperado e prestes a virar estação SSH de um
 servidor FreeBSD. Infraestrutura livre, de baixo orçamento, funcionando
 na bancada — com foto para provar.
-
-*Bit Byte Code — Tecnologia, computação e inteligência artificial.*
