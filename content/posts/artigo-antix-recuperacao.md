@@ -73,7 +73,7 @@ não foi necessário instalar nada. Todo o procedimento aconteceu a
 partir do ambiente Live, sem tocar na instalação do disco até o
 momento certo.
 
-![Menu de inicialização do Kali Linux em modo BIOS](/images/articles/antix-02-menu-kali-live.jpg)
+![Menu de inicialização do Kali Linux em modo BIOS](/images/articles/antix-02-menu-kali-live.png)
 
 ***Figura 2:** Menu do Kali Linux Live em modo BIOS.*
 
@@ -94,7 +94,7 @@ UUIDs e rótulos. A análise apontou a partição raiz da instalação:
 - **Sistema de arquivos:** ext4
 - **Rótulo:** `rootantiX26`
 
-![Área de trabalho do Kali com o ícone da partição do antiX](/images/articles/antix-03-desktop-kali.jpg)
+![Área de trabalho do Kali com o ícone da partição do antiX](/images/articles/antix-03-desktop-kali.png)
 
 ***Figura 3:** Desktop do Kali Live; à esquerda, o ícone da partição do antiX já visível.*
 
