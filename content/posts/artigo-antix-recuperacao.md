@@ -254,7 +254,9 @@ usuário dos arquivos do próprio sistema. No fim, nem escrita foi
 necessária: a senha lembrada abriu a porta do usuário certo.
 
 Mais importante do que recuperar o acesso foi compreender o processo.
-E o PC que laboratório de escola descartou segue em serviço: limpo,
+E o PC antigo, que muitos dariam como descartado, segue em serviço: limpo,
 com memória, antiX recuperado e prestes a virar estação SSH de um
 servidor FreeBSD. Infraestrutura livre, de baixo orçamento, funcionando
 na bancada — com foto para provar.
+
+*Bit Byte Code — Tecnologia, computação e inteligência artificial.*
